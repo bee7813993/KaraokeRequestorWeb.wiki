@@ -1,0 +1,54 @@
+Welcome to the KaraokeRequestorWeb wiki!
+
+KaraokeRequestorWeb
+===================
+
+持ち込みカラオケを行う際に、カラオケ動画をブラウザ上でリクエストをするツール
+
+# 目的
+持ち込みカラオケをする際に、参加者が手持ちのスマホ等でカラオケのデンモクのように曲を検索して予約できるようにする
+その他参加者が曲選択できるイベントとかでも
+
+# できること
+## 持ち込み曲関連
+- 事前に登録作業など不要で、動画ファイルを入れたディスクを持ち寄って使用可能(ファイル名に少なくとも曲名が付いていること)
+- 動画ファイルだけでなくmp3+タイムタグ付き歌詞ファイルも使用可能
+- 参加者の手持ちの端末内の動画ファイルをアップロードしてリクエスト予約可能
+- youtubeのURLを指定してリクエスト予約可能 ※
+## リクエスト予約関連
+- 参加者が手持ちの端末のブラウザから動画を検索しリクエストとして予約
+- アニソンに関しては、作品名、歌手名(その他製作者も)、ブランド名から検索可能(anison.infoのサイトの情報を使用) ※
+- 参加者がカラオケ配信曲を歌いたい場合は、「配信曲を歌う」とリクエストしておくと自分の番になるとカラオケ配信の画面＆音声に自動切替
+- リクエスト予約された曲を順番の入れ替え可能
+## 再生関連
+- リクエスト予約された曲を順番に自動再生
+- 参加者が手持ちの端末から、再生中のPlayerの音量調節、再生停止再開、音声トラック変更(OnVocal/OffVocal等)等の操作可能
+- 参加者が手持ちの端末から、ニコ生風にコメントを画面に流すことが可能 ※
+## その他
+- 機材係は動作中は一切持ち込み用PCを操作する必要なし
+
+※の機能はインターネット接続環境が必要
+
+# 必要な環境
+## 機材
+-Windows PC
+TV出力(HDMI出力)ができて、セカンダリモニタで動画が問題なく再生できる性能のあるもの
+Atom系CPUのPCじゃなければ大抵大丈夫 (それで動かなかったらWindowsをクリーンインストール推奨)
+-Wifiアクセスポイント (少人数の場合スマホテザリングでも可能)
+
+## ソフトウェア
+- ファイル検索ソフト [Everything File Search](http://www.voidtools.com/,"everything")
+- Web Server [xampp](https://www.apachefriends.org/jp/index.html)
+- PHP実行環境 ( xamppに同梱 )
+- 動画Player [MediaPlayerClassic BE](http://sourceforge.net/projects/mpcbe/)
+- 音楽Player [foobar2000](https://www.foobar2000.org/) with foo_httpcontrol [plugin](https://bitbucket.org/oblikoamorale/foo_httpcontrol/wiki/Home) 
+
+# 使用方法（機材係編）
+
+* [xampp版 カラオケ動画検索＆予約ツールの使い方（機材係編）](http://www.evernote.com/l/ANUl7riuX5JLUavqNoyb7QGPEjNmtZhUCSs/)
+* [(旧nginx版)カラオケ動画検索＆予約ツールの使い方（機材係編）](http://www.evernote.com/l/ANUahZjkh51AVY2QnLvMzGtUsn-HOtOjKos/)
+
+# 使用方法(参加者編) の例
+
+* [カラオケ動画検索＆予約ツールの使い方（参加者編）(自動再生開始モード)](http://www.evernote.com/l/ANXA6HGFMU9EbawS_RPyX2y5ePA2UswU4q4/)
+* [カラオケ動画検索＆予約ツールの使い方（参加者編）(手動再生開始モード)](http://www.evernote.com/l/ANXPm-79qtdJh6sWw_9dSBYQkowdldKZ_Ew/)
