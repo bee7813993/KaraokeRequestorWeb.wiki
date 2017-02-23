@@ -1,9 +1,9 @@
-Welcome to the KaraokeRequestorWeb wiki!
+![ゆかりフレンズ](images/yukarifriends_logo.png "ゆかりフレンズ")
 
 ゆかり
 ===================
 
-「ゆかり」(Universal KAraoke REquest Web tool) は  
+「ゆかり」【「ゆ」にばーさる(Universal) 「か」らおけ(Karaoke) 「り」くえすと(Request) うぇぶつーる(Web tool) 】は  
 持ち込みカラオケを行う際に、カラオケ動画をブラウザ上でリクエストをするためツールです。
 
 # 目的
@@ -35,14 +35,13 @@ Welcome to the KaraokeRequestorWeb wiki!
 - 機材係は動作中は一切持ち込み用PCを操作する必要なし
 
 ※1 の機能はインターネット接続環境が必要  
-※2 HDMIスイッチャーV-1HD を使用して、カラオケ機はLive DAM Stadium で可能
+※2 JoySound Maxを使用するか、HDMIスイッチャーV-1HD を使用して、カラオケ機はLive DAM or JoySound Max or f1 で可能
 
 # 必要な環境
 ## 機材
 - Windows PC  
 TV出力(HDMI出力)ができて、セカンダリモニタで動画が問題なく再生できる性能のあるもの  
 Atom系CPUのPCじゃなければ大抵大丈夫 (それで動かなかったらWindowsをクリーンインストール推奨)  
-- Wifiアクセスポイント (少人数の場合スマホテザリングでも可能)  
 
 以上が最低限必要となるもの  
 その他あると便利なもの
