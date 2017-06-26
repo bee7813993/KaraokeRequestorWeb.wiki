@@ -7,7 +7,7 @@
 - [当日準備](https://github.com/bee7813993/KaraokeRequestorWeb/wiki/prepare/_edit)
 - 各機能
     - [カラオケ配信切替](shopkaraoke)[:pencil:](shopkaraoke/_edit)
-    - [オンラインアップデート](onlineupdate)(onlineupdate/_edit)
+    - [オンラインアップデート](onlineupdate)[:pencil:](onlineupdate/_edit)
     - [再生モード](https://github.com/bee7813993/KaraokeRequestorWeb/wiki/playmode/_edit)
     - [コメント表示](https://github.com/bee7813993/KaraokeRequestorWeb/wiki/comment/_edit)
     - [トップ画面メッセージ](https://github.com/bee7813993/KaraokeRequestorWeb/wiki/message/_edit)
