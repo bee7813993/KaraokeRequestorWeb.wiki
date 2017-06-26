@@ -1,13 +1,13 @@
 # 目次
 
-- [TOP](https://github.com/bee7813993/KaraokeRequestorWeb/wiki/Home.md)
+- [TOP](https://github.com/bee7813993/KaraokeRequestorWeb/wiki/)
 - [必要なもの](https://github.com/bee7813993/KaraokeRequestorWeb/wiki/requires/_edit)
 - [再生可能形式](https://github.com/bee7813993/KaraokeRequestorWeb/wiki/prepare/_edit)
 - [インストール](https://github.com/bee7813993/KaraokeRequestorWeb/wiki/install/_edit)
 - [当日準備](https://github.com/bee7813993/KaraokeRequestorWeb/wiki/prepare/_edit)
 - 各機能
-    - [カラオケ配信切替](https://github.com/bee7813993/KaraokeRequestorWeb/wiki/shopkaraoke/_edit)
-    - [オンラインアップデート](https://github.com/bee7813993/KaraokeRequestorWeb/wiki/onlineupdate/_edit)
+    - [カラオケ配信切替](shopkaraoke)[:pencil:](shopkaraoke/_edit)
+    - [オンラインアップデート](onlineupdate)(onlineupdate/_edit)
     - [再生モード](https://github.com/bee7813993/KaraokeRequestorWeb/wiki/playmode/_edit)
     - [コメント表示](https://github.com/bee7813993/KaraokeRequestorWeb/wiki/comment/_edit)
     - [トップ画面メッセージ](https://github.com/bee7813993/KaraokeRequestorWeb/wiki/message/_edit)
