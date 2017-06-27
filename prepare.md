@@ -15,7 +15,7 @@
 %AppData%\Microsoft\Windows\Start Menu\Programs\Startup
 
 ## foobar2000
-"C:\xampp\htdocs\foobar2000\"
+"C:\xampp\htdocs\foobar2000\"の中の「foobar2000.exe」
 をダブルクリックで起動、表示したい画面でタイトルバーをダブルクリックするなどして最大化しておいてください。
 
 ## 音量調整
