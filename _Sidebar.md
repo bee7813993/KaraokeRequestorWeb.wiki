@@ -2,7 +2,7 @@
 
 - [TOP](Home)
 - [必要なもの](requires)
-- [再生可能形式](prepare)
+- [再生可能形式](playableformat)
 - [インストール](install)
 - [当日準備](prepare)
 - 各機能
