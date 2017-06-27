@@ -14,6 +14,11 @@
 
 %AppData%\Microsoft\Windows\Start Menu\Programs\Startup
 
+## Everything
+
+Everythingの「検索データ」→「フォルダ」の設定に、動画が入っているディスク＆フォルダを追加する。
+途中でディスクを追加したときは、ここに追加設定をする。
+
 ## foobar2000
 "C:\xampp\htdocs\foobar2000\"の中の「foobar2000.exe」
 をダブルクリックで起動、表示したい画面でタイトルバーをダブルクリックするなどして最大化しておいてください。
