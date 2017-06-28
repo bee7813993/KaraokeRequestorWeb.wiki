@@ -13,7 +13,7 @@
     - [トップ画面メッセージ](message)
     - [予約用曲リスト作成](otherlist)
     - [簡易認証](easyauth)
-    - [公開用シンプルリクエストリスト](publishlist)
+    - [セットリスト機能](playedlist)
     - [キーチェンジ](keychange)
     - [別プレーヤー再生](otherplayer)
     - [別部屋URL](otherroom)
