@@ -4,14 +4,14 @@
 
 参加者が歌う曲をリクエストした結果が表示されています。
 
-![予約一覧全部](../images/requestlist.png "予約一覧全部")
+![予約一覧全部](../wiki/images/requestlist.png "予約一覧全部")
 
 ## 再生状況表示
 自動再生では「再生状況」が「未再生」となっている一番下の項目が再生され、
 再生を開始すると「再生中」
 再生が終了すると「再生済」になります。
 
-![再生状況表示](../images/requestlist_playstatus_show.png "再生状況表示")
+![再生状況表示](../wiki/images/requestlist_playstatus_show.png "再生状況表示")
 
 
 ## 予約一覧画面でできる操作
@@ -19,7 +19,7 @@
 ### リスト操作
 予約一覧の1項目についての操作ができます。
 
-![リスト操作](../images/requestlist_listop.png "リスト操作")
+![リスト操作](../wiki/images/requestlist_listop.png "リスト操作")
 
 * 「上へ」：リクエスト順を1つ上へ移動します。
 * 「下へ」：リクエスト順を1つ下へ移動します。
@@ -29,7 +29,7 @@
 
 ### 再生状況
 
-![再生状況表示](../images/requestlist_playstatus_show.png "再生状況表示")
+![再生状況表示](../wiki/images/requestlist_playstatus_show.png "再生状況表示")
 
 状態を「未再生」か「再生済」に変更します。
 
@@ -39,11 +39,11 @@
 
 コメントが表示されている場所を押すと、編集画面が表示されます。
 
-![コメント編集](../images/requestlist_commentedit.png "コメント編集")
+![コメント編集](../wiki/images/requestlist_commentedit.png "コメント編集")
 
 ## リスト上部
 
-![一覧上部メニュー](../images/requestlist_overpart.png "一覧上部メニュー")
+![一覧上部メニュー](../iwiki/mages/requestlist_overpart.png "一覧上部メニュー")
 
 ### 自動リロード
 
@@ -72,6 +72,6 @@ Show 「数値」 entriesの値を変更することで
 「リクエストリスト（CSV）ダウンロード」ボタンで、
 予約一覧の内容がCSV形式でダウンロードできます。
 
-![セトリダウンロード](../images/requestlist_listdownload.png "CSVダウンロード")
+![セトリダウンロード](../wiki/images/requestlist_listdownload.png "CSVダウンロード")
 
 セトリまとめ等に使ってください。
