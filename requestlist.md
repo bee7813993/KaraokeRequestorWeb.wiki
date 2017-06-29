@@ -43,7 +43,7 @@
 
 ## リスト上部
 
-![一覧上部メニュー](../iwiki/mages/requestlist_overpart.png "一覧上部メニュー")
+![一覧上部メニュー](../wiki/images/requestlist_overpart.png "一覧上部メニュー")
 
 ### 自動リロード
 
