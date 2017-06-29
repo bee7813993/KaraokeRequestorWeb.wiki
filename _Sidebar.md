@@ -27,6 +27,6 @@
     - [別部屋URL](otherroom)
     - [ヘルプURL指定](helpurl)
     - [リクエスト時ピッタリ移動](moveorder)
-    - [表示優先度](bingo)
+    - [表示優先度](prioritylist)
     - [見つからなかった曲リスト](notfoundlist)
     - [ビンゴ](bingo)
