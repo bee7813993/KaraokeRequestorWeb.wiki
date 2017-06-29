@@ -25,6 +25,7 @@ Youtube等のURLで予約します。再生時はMPC-BEがストリーミング�
 ### 使用方法
 
 いろいろ予約の中の「ファイル転送」を押します。
+![いろいろ予約設定](../wiki/images/otherrequest_menu.png "いろいろ予約設定")
 
 ![いろいろ予約設定](../wiki/images/otherrequest_filetrans_start.png "いろいろ予約設定")
 
