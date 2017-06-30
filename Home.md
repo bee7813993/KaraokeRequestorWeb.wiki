@@ -64,34 +64,43 @@ Atom系CPUのPCじゃなければ大抵大丈夫 (それで動かなかったら
 
 # 使用方法（機材係編）
 
+## 目次
 
-
-* [xampp版 カラオケ動画検索＆予約ツールの使い方（機材係編）](http://www.evernote.com/l/ANUl7riuX5JLUavqNoyb7QGPEjNmtZhUCSs/)
-
-# 目次
-
-- [TOP （本ページ）](Home)
+- [TOP](Home)
 - [必要なもの](requires)
 - [再生可能形式](playableformat)
 - [インストール](install)
 - [当日準備](prepare)
+- 画面説明
+    - [予約一覧](requestlist)
+    - [検索](search)
+    - [いろいろ予約](variousrequest)
+    - [リクエスト確認](requestconfirm)
+    - [Player](Player)
+    - [コメント](comment)
+    - [接続情報表示](connectinfo)
+    - [設定](configure)
 - 各機能
     - [カラオケ配信切替](shopkaraoke)
     - [オンラインアップデート](onlineupdate)
     - [再生モード](playmode)
     - [コメント表示](comment)
     - [トップ画面メッセージ](message)
-    - [予約用曲リスト作成](otherlist)
+    - [予約用曲リスト作成](http://bit.ly/2m22mAU)
     - [簡易認証](easyauth)
-    - [公開用シンプルリクエストリスト](publishlist)
+    - [セットリスト機能](playedlist)
     - [キーチェンジ](keychange)
     - [別プレーヤー再生](otherplayer)
     - [別部屋URL](otherroom)
     - [ヘルプURL指定](helpurl)
     - [リクエスト時ピッタリ移動](moveorder)
-    - [表示優先度](bingo)
+    - [表示優先度](prioritylist)
     - [見つからなかった曲リスト](notfoundlist)
-    - [ビンゴ](bingo)
+    - [ビンゴ](http://bit.ly/2kL9x1m)
+
+## 旧機材係向けマニュアル
+[xampp版 カラオケ動画検索＆予約ツールの使い方（機材係編）](http://www.evernote.com/l/ANUl7riuX5JLUavqNoyb7QGPEjNmtZhUCSs/)
+
 
 # 使用方法(参加者編) の例
 
