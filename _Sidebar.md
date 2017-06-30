@@ -30,5 +30,5 @@
     - [リクエスト時ピッタリ移動](moveorder)
     - [表示優先度](prioritylist)
     - [見つからなかった曲リスト](notfoundlist)
-    - [ビンゴ](http://bit.ly/2kL9x1m)
+    - [ビンゴ](bingo)
 - [よくある質問](faq)
