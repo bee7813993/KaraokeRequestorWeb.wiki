@@ -9,8 +9,9 @@
     - [予約一覧](requestlist)
     - [検索](search)
     - [いろいろ予約](variousrequest)
+    - [リクエスト確認](requestconfirm)
     - [Player](Player)
-    - [コメント](comment)
+    - [コメント](comment_screen)
     - [接続情報表示](connectinfo)
     - [設定](configure)
 - 各機能
