@@ -31,4 +31,4 @@
     - [表示優先度](prioritylist)
     - [見つからなかった曲リスト](notfoundlist)
     - [ビンゴ](http://bit.ly/2kL9x1m)
-- よくある質問(faq)
+- [よくある質問](faq)
