@@ -96,7 +96,8 @@ Atom系CPUのPCじゃなければ大抵大丈夫 (それで動かなかったら
     - [リクエスト時ピッタリ移動](moveorder)
     - [表示優先度](prioritylist)
     - [見つからなかった曲リスト](notfoundlist)
-    - [ビンゴ](http://bit.ly/2kL9x1m)
+    - [ビンゴ](bingo)
+- [よくある質問](faq)
 
 ## 旧機材係向けマニュアル
 [xampp版 カラオケ動画検索＆予約ツールの使い方（機材係編）](http://www.evernote.com/l/ANUl7riuX5JLUavqNoyb7QGPEjNmtZhUCSs/)
