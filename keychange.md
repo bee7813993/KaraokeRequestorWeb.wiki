@@ -13,6 +13,10 @@ http://shinta.coresv.com/software/easykeychanger_jpn/
 簡易キーチェンジャーのヘルプに記載されていない注意点をいくつか、
 
 * 「ffdshow Audio Processor」の設定
+
+DL先
+http://ffdshow-tryout.sourceforge.net/ 
+
 「簡易キーチェンジャー」は16bitの音源しか受け付けないので、16bit形式だけで出力するように「ffdshow Audio Processor」を設定します。  
 まず、外部フィルターの「ffdshow Audio Processor」となっているところをダブルクリックして「ffdshow Audio Processor」の設定を出します。  
 ![](https://www.pcgame-r18.jp/wp/wp-content/uploads/2017/05/4ac72d63c8e6f466d8a37132f7959ca9.png)
