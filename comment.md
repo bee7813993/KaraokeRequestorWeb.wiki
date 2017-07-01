@@ -12,6 +12,11 @@
 
 ![コメント設定](../wiki/images/comment_config.png)
 
+SHINTAさん作の「ゆっこビュー」  
+http://shinta.coresv.com/software/yukkoview_jpn/  
+でも、今標準で入っているコメントプレーヤーの代わりに動くみたいです。（あまり検証できてない）
+
+
 ## 当日準備
 
 コメントアプリの起動  
