@@ -92,7 +92,7 @@ xamppが標準の「c:\xampp」にインストールされているとして、�
 「検索データ」→「除外」設定の中の「検索対象を以下のファイルのみに制限する」の欄に、  
 動画の拡張子を設定する。  
 例）  
-*.mp4;*.avi;*.mkv;*.flv;*.mpg;*.mov;*.wmv,*.mp3;*.m4a;*.wav;*.wma  
+`*.mp4;*.avi;*.mkv;*.flv;*.mpg;*.mov;*.wmv,*.mp3;*.m4a;*.wav;*.wma`  
 ほかのファイル形式とかあるならそれも追記する。  
 
 ![ゆかりインストール](../wiki/images/Everything_Setting3.png "ゆかりインストール")
