@@ -95,6 +95,7 @@ https://www.youtube.com/watch?v=soVN0GUZU-A
 コマンドプロンプトを管理者権限で起動して、  
 ToggleSuspend.ps1のあるフォルダに CD /d で移動  
 `PowerShell -ExecutionPolicy Bypass -NoProfile -File ToggleSuspend.ps1`  
-コマンドを実行】
+コマンドを実行  
+「SuspendOnIdle」が「disabled」になるように変更】
 
 接続するHDD毎に実行する必要があります。
