@@ -89,4 +89,12 @@ https://www.pcgame-r18.jp/owncloud/index.php/s/irUI9zD9uyDXq3Z
 
 https://www.youtube.com/watch?v=soVN0GUZU-A
 
-のようにして動作中にスリープする機能を無効化してください。接続するHDD毎に実行する必要があります。
+のようにして動作中にスリープする機能を無効化してください。
+
+【動画の内容を書き起こすと(コマンドコピペ用)  
+コマンドプロンプトを管理者権限で起動して、  
+ToggleSuspend.ps1のあるフォルダに CD /d で移動  
+`PowerShell -ExecutionPolicy Bypass -NoProfile -File ToggleSuspend.ps1`  
+コマンドを実行】
+
+接続するHDD毎に実行する必要があります。
