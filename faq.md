@@ -99,3 +99,22 @@ ToggleSuspend.ps1のあるフォルダに CD /d で移動
 「SuspendOnIdle」が「disabled」になるように変更】
 
 接続するHDD毎に実行する必要があります。
+
+### 自動再生を開始しても黒いコマンドプロンプトの画面が表示されない、設定画面でpfwdの起動をしてもうまく動かない
+
+xamppの設定で、apacheがServiceとして動作するような設定になっていると、うまく動作しません。
+
+管理者としてxamppを起動して
+
+![xampp service Enabled](../wiki/images/xamppserviceenabled.png)
+
+このように、Serviceのところに緑のチェックが入っているとServiceとして動作しています。
+
+この状態ではうまく動作しないので、チェックの部分をもう一度押して
+
+![xampp service Enabled](../wiki/images/xamppservicedisabled.png)
+
+Serviceのところに赤い×マークが入る状態にしてください。
+
+そして、普段は極力「管理者」としてxamppを起動しないようにしてください。
+
