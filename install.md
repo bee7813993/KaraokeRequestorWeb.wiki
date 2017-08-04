@@ -180,6 +180,28 @@ Filename formatに「 $replace(%path%,%filename_ext%,)%filename%\* 」がなけ�
 
 ![ゆかりインストール](../wiki/images/foobar_addart2.png "ゆかりインストール")
 
+### プライベートIP用オンライン接続
+
+ゆかりのインストールフォルダ（ 標準でC:\xampp\htdocs\ ）の中の 「pfwd_forykr」フォルダ内にある、
+
+![pfwdの場所](../wiki/images/pfwdlocation.png "pfwdの場所")
+
+「setup.bat」を起動します。
+
+黒いコマンドプロンプト画面が現れて、
+
+![ゆかりインストール](https://www.pcgame-r18.jp/wp/wp-content/uploads/2017/01/keysetup.png "ゆかりインストール")
+
+Store key in cache? (y/n)  
+と聞かれるのでyを入力してEnterを押します。
+
+すると
+
+![ゆかりインストール](https://www.pcgame-r18.jp/wp/wp-content/uploads/2017/01/keysetup_fin2.png "ゆかりインストール")
+
+login as:
+と表示されるのでコマンドプロンプトの右上の×を押して終了させます。
+
 ### オンラインアップデート
 
 全ての設定が終わった後、「ゆかり」の設定画面の下にある  
