@@ -15,8 +15,15 @@ TCP         0.0.0.0:80
 
 ![faqskype](../wiki/images/netstat80.png)
 
-掴んでいるプログラムがnetstatでもわからない場合はIISが起動しているかもしれません。
-http://tikuwakb.biz/?p=465
+「所有者情報が取得できません」などと表示されて、
+掴んでいるプログラムがnetstatでもわからない場合はサービスで起動しているプログラムが動作しているかもしれません。
+
+サービスで起動している可能性があるプログラム
+
+|プログラム名|削除方法|
+|:-----------|:-----------|
+|IIS(Microsoft Internet Information Services ) | http://tikuwakb.biz/?p=465 |
+| Asus Display Control | アンインストール |
 
 掴んでいるプログラムを止めたり変更したりした後は、xamppのコントロールパネルにてApacheをStopしてからStartします。
 
