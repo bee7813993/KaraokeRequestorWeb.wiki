@@ -94,7 +94,7 @@
     - [再生モード](playmode)
     - [コメント表示](comment)
     - [トップ画面メッセージ](message)
-    - [予約用曲リスト作成](http://bit.ly/2m22mAU)
+    - [予約用曲リスト作成](otherlist)
     - [簡易認証](easyauth)
     - [セットリスト機能](playedlist)
     - [キーチェンジ](keychange)
