@@ -90,6 +90,7 @@
     - [設定](configure)
 - 各機能
     - [カラオケ配信切替](shopkaraoke)
+    - [小休止](pause)
     - [オンラインアップデート](onlineupdate)
     - [再生モード](playmode)
     - [コメント表示](comment)
