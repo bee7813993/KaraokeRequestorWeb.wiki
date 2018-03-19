@@ -21,6 +21,7 @@
     - [再生モード](playmode)
     - [コメント表示](comment)
     - [トップ画面メッセージ](message)
+    - [りすたーDB検索](search_listerdb)
     - [予約用曲リスト作成](otherlist)
     - [簡易認証](easyauth)
     - [セットリスト機能](playedlist)
