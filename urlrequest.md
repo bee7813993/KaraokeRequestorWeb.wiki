@@ -22,6 +22,7 @@ MPC-BEの設定で
 ![MPC-BE-YOUTUBECONFIG](../wiki/images/mpcbe_youtube_optionsetting.png "MPC-BE-YOUTUBECONFIG")
 
 「動画共有サービス」の設定内の「youtube-dl」の項目にチェックを入れます。
+
 ※この項目がない場合は、MPC-BEのバージョンが古いので新しいものをインストールしてください。
 
 https://github.com/ytdl-org/youtube-dl/releases
