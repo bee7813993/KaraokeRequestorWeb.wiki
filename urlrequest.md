@@ -7,7 +7,7 @@
 ## 準備
 
 MPC-BEのURLを開く機能を使用するので、開きたいURLをMPC-BEで開いて
-[MPC-BE-URLOPENTEST](../wiki/images/mpcbe_youtubeopentest.png "MPC-BE-URLOPENTEST")
+![MPC-BE-URLOPENTEST](../wiki/images/mpcbe_youtubeopentest.png "MPC-BE-URLOPENTEST")
 
 再生できることを確認してください。
 
@@ -19,7 +19,7 @@ MPC-BEのURLを開く機能を使用するので、開きたいURLをMPC-BEで�
 
 MPC-BEの設定で
 
-[MPC-BE-YOUTUBECONFIG](../wiki/images/mpcbe_youtube_optionsetting.png "MPC-BE-YOUTUBECONFIG")
+![MPC-BE-YOUTUBECONFIG](../wiki/images/mpcbe_youtube_optionsetting.png "MPC-BE-YOUTUBECONFIG")
 
 「動画共有サービス」の設定内の「youtube-dl」の項目にチェックを入れます。
 ※この項目がない場合は、MPC-BEのバージョンが古いので新しいものをインストールしてください。
@@ -28,13 +28,13 @@ https://github.com/ytdl-org/youtube-dl/releases
 
 のサイトから
 
-[DOWNLOAD-YOUTUBEDL](../wiki/images/download_youtubedl.png "DOWNLOAD-YOUTUBEDL")
+![DOWNLOAD-YOUTUBEDL](../wiki/images/download_youtubedl.png "DOWNLOAD-YOUTUBEDL")
 
 「youtube-dl.exe」をダウンロードし
 
 MPC-BEのインストール先フォルダー
 
-[SET-YOUTUBEDL](../wiki/images/set_youtubedl.png "SET-YOUTUBEDL")
+![SET-YOUTUBEDL](../wiki/images/set_youtubedl.png "SET-YOUTUBEDL")
 
 にyoutube-dl.exe ファイルを置きます。
 
