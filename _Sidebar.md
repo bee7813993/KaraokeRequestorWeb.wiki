@@ -33,4 +33,5 @@
     - [表示優先度](prioritylist)
     - [見つからなかった曲リスト](notfoundlist)
     - [ビンゴ](bingo)
+    - [URLリクエスト機能](urlrequest)
 - [よくある質問](faq)
