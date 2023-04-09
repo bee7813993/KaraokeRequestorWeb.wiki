@@ -20,9 +20,7 @@ https://shinta.coresv.com/software/yukkoview2-jpn/
 
 ## 当日準備
 
+Windowsのスタートメニューから
 「ゆっこビュー」を起動します。
-（xamppのインストールフォルダーを変えてなければ、「C:\xampp\htdocs\YukkoView」に実行ファイルがあるはず）
 
-ゆっこビューの「起動と同時にコメント表示を開始する」にチェックを入れて、
-ゆっこビューのショートカットをスタートアップメニュー「%Appdata%\Microsoft\Windows\Start Menu\Programs\Startup」
-に入れておくとWindows起動時に自動で起動して便利かもしれません。
+
