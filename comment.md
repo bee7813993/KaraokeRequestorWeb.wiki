@@ -13,7 +13,7 @@
 ![コメント設定](../wiki/images/comment_config.png)
 
 SHINTAさん作の「ゆっこビュー」を使用します。  
-http://shinta.coresv.com/software/yukkoview_jpn/  
+https://shinta.coresv.com/software/yukkoview2-jpn/  
 
 セットアップ方法は「ゆっこビュー」のサイト参照
 
