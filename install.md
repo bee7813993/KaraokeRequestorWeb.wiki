@@ -20,9 +20,9 @@ Everything, MPC-BE, foobar2000(ゆかり同梱なので設定のみ)
 
 ![xamppインストール](../wiki/images/xampp_download.png "xamppインストール")
 
-から、PHPバージョンが7.1以上のもの（それ以下だとトラック検出機能等で不具合が確認されています）
+から、PHPバージョンが7.1以上のもの（それ以下だとトラック検出機能等で不具合が確認されています）をダウンロード  
  （**PHP8にも対応しました オンラインアップデートで最新版にしてください**）
-をダウンロード
+
 
 * ゆかり https://github.com/bee7813993/KaraokeRequestorWeb/releases
 
