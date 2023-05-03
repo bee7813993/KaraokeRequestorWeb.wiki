@@ -21,7 +21,7 @@ Everything, MPC-BE, foobar2000(ゆかり同梱なので設定のみ)
 ![xamppインストール](../wiki/images/xampp_download.png "xamppインストール")
 
 から、PHPバージョンが7.1以上のもの（それ以下だとトラック検出機能等で不具合が確認されています）
-8未満のもの （**PHP8以降では正常に動作しません**）
+ （**PHP8にも対応しました オンラインアップデートで最新版にしてください**）
 をダウンロード
 
 * ゆかり https://github.com/bee7813993/KaraokeRequestorWeb/releases
@@ -69,6 +69,23 @@ WinsowsApp https://apps.microsoft.com/store/detail/%E3%82%86%E3%81%8B%E3%82%8A%E
 
 xamppが標準の「c:\xampp」にインストールされているとして、以降のセットアップの説明をします。
 
+QRコードが表示されない場合は以下の修正をします。
+#### php.iniの編集
+ 
+C:\xampp\php にある php.ini ファイル
+
+![xamppインストール](../wiki/images/xampp_phpini_loc.png "xamppインストール")
+ 
+を開き
+
+`;extension=gd`
+の行を先頭の`;`を削除し
+`extension=gd`
+に変更し保存します。  
+
+![xamppインストール](../wiki/images/xampp_phpini_editbefore.png "xamppインストール") ⇒ ![xamppインストール](../wiki/images/xampp_phpini_editafter.png "xamppインストール")
+
+この修正をした後xamppのApacheのStop→Startが必要です
 ### ゆかり
 
 ダウンロードしたインストーラーを実行します。  
