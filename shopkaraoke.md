@@ -9,7 +9,8 @@
 HDMIセレクタ―のゆかりから制御してHDMIの映像を切り替えます。
 対応しているHDMIセレクターは
 * Roland V-HD1
-* Blackmagic ATEM Mini (要HDMIスプリッター)   
+* Blackmagic ATEM Mini (要HDMIスプリッター)
+
 の２機種になります。
 
 〇 メリット  
