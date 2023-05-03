@@ -13,16 +13,14 @@
 ![コメント設定](../wiki/images/comment_config.png)
 
 SHINTAさん作の「ゆっこビュー」を使用します。  
-http://shinta.coresv.com/software/yukkoview_jpn/  
+https://shinta.coresv.com/software/yukkoview2-jpn/  
 
 セットアップ方法は「ゆっこビュー」のサイト参照
 
 
 ## 当日準備
 
+Windowsのスタートメニューから
 「ゆっこビュー」を起動します。
-（xamppのインストールフォルダーを変えてなければ、「C:\xampp\htdocs\YukkoView」に実行ファイルがあるはず）
 
-ゆっこビューの「起動と同時にコメント表示を開始する」にチェックを入れて、
-ゆっこビューのショートカットをスタートアップメニュー「%Appdata%\Microsoft\Windows\Start Menu\Programs\Startup」
-に入れておくとWindows起動時に自動で起動して便利かもしれません。
+
