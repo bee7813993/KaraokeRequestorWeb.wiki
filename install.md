@@ -84,7 +84,7 @@ C:\xampp\php にある php.ini ファイル
 に変更し保存します。  
 
 ![xamppインストール](../wiki/images/xampp_phpini_editbefore.png "xamppインストール")   
-↓
+↓  
  ![xamppインストール](../wiki/images/xampp_phpini_editafter.png "xamppインストール")
 
 この修正をした後xamppのApacheのStop→Startが必要です
