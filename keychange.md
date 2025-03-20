@@ -10,7 +10,7 @@ http://shinta.coresv.com/software/easykeychanger_jpn/
 
 簡易キーチェンジャー配布サイトの「簡易キーチェンジャー　ヘルプ」の内容に従ってセットアップしてください。
 
-WMA系のオーディオコーデックを使っている動画に対応するため、
+WMA系のオーディオコーデックを使っている動画では音が出なくなってしまうため、
 セットアップ後、LAV Audio Decoderの設定で、wmaなんたらとなっているcodecのチェックが全部外れているものをチェックを入れるようにしてください。
 
 ![](https://www.pcgame-r18.jp/kcLav.jpg)  
