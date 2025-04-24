@@ -125,6 +125,19 @@ MPC-BEのセットアッププログラムを実行しインストール。
 
 ![ゆかりインストール](../wiki/images/MPC-BE_VideoRenderer.png "ゆかりインストール")
 
+
+【再生が重く感じるPCの場合は】  
+
+「MPC Video Renderer」を選択した状態で右の「プロパティ」ボタンを押す。
+
+![image](https://github.com/user-attachments/assets/bfaa0249-7fbb-413f-8a22-917bd5640366)
+
+「Use for resizing」をオフ、
+「Chroma upsampling」「Upscaling」「Downscaling」は選択できる一番上の物を選択します。
+
+![image](https://github.com/user-attachments/assets/ab8e47c0-32a6-452f-98e5-a0f461827d8f)
+
+
 「音声」の設定で「音声レンダラー」として「MPC Audio Renderer」を選択。
 
 ![ゆかりインストール](../wiki/images/MPC-BE_AudioRenderer.png "ゆかりインストール")
