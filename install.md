@@ -18,7 +18,7 @@ Everything, MPC-BE, foobar2000(ゆかり同梱なので設定のみ)
 
 リンク先のダウンロードページ
 
-![xamppインストール](../wiki/images/xampp_download.png "xamppインストール")
+![image](https://github.com/user-attachments/assets/0a53af73-76b3-47b8-bbfc-67f7a8ee34c4)
 
 から、PHPバージョンが8.0以上のもの（それ以下だとトラック検出機能等で不具合が確認されています）をダウンロード  
  （**PHP7以下は動作検証されていません**）
@@ -48,7 +48,7 @@ WinsowsApp https://apps.microsoft.com/store/detail/%E3%82%86%E3%81%8B%E3%82%8A%E
 基本的に 64bit版であるファイル名に「x64」がついているインストーラーを使用してください。  
 パフォーマンスに問題があるので、バージョン1.8以上の物を使用してください
 
-【以降なくてもいいもの】
+【以降なくてもいいかもしれないもの】
 
 * Everything http://www.voidtools.com/downloads/
 
@@ -110,16 +110,29 @@ MPC-BEのセットアッププログラムを実行しインストール。
 ![ゆかりインストール](../wiki/images/MPC-BEconfig1.png "ゆかりインストール")
 
 「プレーヤー」設定で  
-「終了時のウィンドウ位置を記憶」  
-「終了時のウィンドウサイズを記憶」  
 「終了時のPnS拡大率を記憶」  
-にそれぞれチェックを入れる
+にチェックを入れる
 
-![ゆかりインストール](../wiki/images/MPC-BEconfig2.png "ゆかりインストール")
+![MPC-BE 設定 - プレーヤー](https://github.com/user-attachments/assets/c8a1ba71-8a0d-421d-85d9-89e79edc8793)
 
-「ウェブ インタフェース」設定で「このポートで待機：」にチェックを入れ、右の番号を「13579」とする。
+「ウィンドウサイズ」 設定で
+「終了時のウィンドウ位置を記憶する」  
+「終了時のウィンドウサイズを記憶する」  
+にチェックを入れる
 
-![ゆかりインストール](../wiki/images/MPC-web.jpg "ゆかりインストール")
+![MPC-BE 設定 - ウィンドウサイズ](https://github.com/user-attachments/assets/3fed45e6-588a-4bd5-a219-9b37d7cedb45)
+
+全画面表示設定で  
+「全画面表示でファイルを開く」にチェックを入れる。  
+「再生終了時に全画面表示を解除する」のチェックを外しておくと、１曲再生終了後にフルスクリーンが解除されなくなります。
+
+![MPC-BE 設定 - 全画面表示](https://github.com/user-attachments/assets/a53af2b5-bd02-4d5b-9cbb-fa14e5162790)
+
+
+
+「ウェブ インタフェース」設定で「待機するポート：」にチェックを入れ、右の番号を「13579」とする。
+
+![MPC-BE 設定 - ウェブ インタフェース](https://github.com/user-attachments/assets/f1cabd5f-34f3-44c8-a4ed-6d0ca452ee06)
 
 「映像」の設定で「ビデオレンダラー」として「MPC Video Renderer」を選択。
 
@@ -260,3 +273,37 @@ Windows ファイアウォールの設定画面が出るので、両方のネッ
 全ての設定が終わった後、「ゆかり」の設定画面の下にある  
 「オンラインアップデート」ボタンから、  
 最新版にアップデートすることをお勧めします。
+
+# アンインストールおよびクリーンインストール
+
+何か動作がおかしくなった場合、アンインストールしてクリーンインストールすることで不具合が解消することがあります。
+
+## アンインストール
+
+### 設定内容の退避
+
+c:\xampp\htdocs フォルダで、「種類」でソートして、「環境設定」のファイルをどこかにコピーしておきます。
+
+![image](https://github.com/user-attachments/assets/c068d20e-745e-430c-88ae-7c8ec30860bd)
+
+### ゆかりのアンインストール
+
+Windowsからゆかりをアンインストールします。
+
+![image](https://github.com/user-attachments/assets/a39b0449-cbd8-4730-897f-ea494d5a5a9b)
+
+c:\xampp\htdocs フォルダを削除します。
+
+![image](https://github.com/user-attachments/assets/6c9ca78e-aff8-4cd8-b273-a3e277c1ad79)
+
+## 再インストール
+
+ゆかりのインストーラーで、ゆかりをインストールします。
+
+オンラインアップデートでゆかりを最新にします。
+
+退避しておいた 「環境設定」 のファイルを元の c:\xampp\htdocs フォルダーに上書きでコピーします。
+
+
+
+
