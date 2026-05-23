@@ -15,6 +15,7 @@
     - [接続情報表示](connectinfo)
     - [設定](configure)
 - 各機能
+    - [オンライン接続](Online-Connection)
     - [カラオケ配信切替](shopkaraoke)
     - [小休止](pause)
     - [オンラインアップデート](onlineupdate)
