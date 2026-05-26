@@ -52,12 +52,16 @@ WireGuard Portal で発行された設定で WireGuard トンネルを張ると�
 WireGuard Portal で `.conf` を生成し、WireGuard for Windows にインポート＆有効化します。
 具体的な操作は wireguard-portal 側の利用ガイドを参照してください。
 
+![WireGuard Portal トップ画面](images/wgportal_top.png)
+
 - 参照: [wireguard-portal 利用ガイド — STEP 1〜4](https://github.com/bee7813993/wireguard-portal/blob/main/docs/%E5%88%A9%E7%94%A8%E3%82%AC%E3%82%A4%E3%83%89.md#step-1--ポータルで設定ファイルを作成する)
   1. ポータルの「**公開ポート番号 (TCP)**」欄に利用するポート番号を入力し、「**設定を生成する**」をクリック
   2. **削除トークンが表示された場合は必ずコピーして保存**（画面を閉じると二度と表示されません）
   3. `wg-client_[ポート番号].conf` をダウンロード
   4. WireGuard for Windows に `.conf` をインポート
   5. トンネルを **有効化**（左のアイコンが緑のシールドになればOK）
+
+![WireGuard Portal 入力フォーム／削除フォーム](images/wgportal_forms.png)
 
 > **ポイント:** 同じポート番号を再生成すると以前の `.conf` と削除トークンは無効になります。再生成したら必ず WireGuard 側で再インポート、削除トークンも保存し直してください。
 
@@ -78,7 +82,7 @@ WireGuard Portal で `.conf` を生成し、WireGuard for Windows にインポ�
 ゆかり側にも、外部から到達する際の **ポート番号** と **ホスト名** を覚えてもらいます。
 
 1. ゆかり TOP 画面の「Help等」メニュー →「**設定**」を押す
-2. 認証ダイアログでユーザー名 `admin`（パスワードは空欄）でログイン
+2. 認証ダイアログでユーザー名 `admin` でログイン（パスワードは各機材係の設定に従う）
 3. 設定画面内の「**オンライン接続設定ページへ**」リンクから、オンライン接続設定ページに移動
 4. 以下を入力する
 
@@ -92,6 +96,10 @@ WireGuard Portal で `.conf` を生成し、WireGuard for Windows にインポ�
    - **WireGuard:** `実行中` になっていること
    - **オンライン接続:** `OK` になっていること（NG の場合は「再確認」を押す／本ページ末尾の [トラブルシューティング](#トラブルシューティング) を参照）
 
+![オンライン接続設定 - 接続ステータス/pfwd制御](images/yukari_online_settings_top.png)
+
+![オンライン接続設定 - 入力フォーム](images/yukari_online_settings_form.png)
+
 > このページの「pfwd 制御」は旧方式用のセクションです。WireGuard 方式では **pfwd を起動しないまま**にしておきます。
 
 ## STEP 4. 参加者用の接続情報を表示する
@@ -99,6 +107,8 @@ WireGuard Portal で `.conf` を生成し、WireGuard for Windows にインポ�
 1. ゆかり TOP の「Help等」メニュー →「**接続情報表示**」をクリック
 2. 「**オンライン版接続先**」セクションに、`http://ykr.moe:[公開ポート]/` の URL と QR コードが表示される
 3. 簡易認証を使う場合は「**認証キーワード**」もこの画面に表示される
+
+![接続情報表示画面（オンライン版接続先 URL ＋ QR コード）](images/yukari_connectinfo.png)
 
 参加者には、この画面（または URL／QR コード）を共有してください。
 画面は機材PC以外（参加者のスマホ等）でも開けるので、遅れて来た人にも近くの人がそれを見せれば共有できます。
