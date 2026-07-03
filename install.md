@@ -205,27 +205,11 @@ Filename formatに「 $replace(%path%,%filename_ext%,)%filename%\* 」がなけ�
 
 ![ゆかりインストール](../wiki/images/foobar_addart2.png "ゆかりインストール")
 
-### プライベートIP用オンライン接続
+### オンライン接続用のセットアップ
 
-ゆかりのインストールフォルダ（ 標準でC:\xampp\htdocs\ ）の中の 「pfwd_forykr」フォルダ内にある、
+参加者を外部ネットワークから接続させたい場合、現在は **WireGuard Portal** 方式を使用します。セットアップ手順は → [オンライン接続](Online-Connection)
 
-![pfwdの場所](../wiki/images/pfwdlocation.png "pfwdの場所")
-
-「setup.bat」を起動します。
-
-黒いコマンドプロンプト画面が現れて、
-
-![ゆかりインストール](https://www.pcgame-r18.jp/wp/wp-content/uploads/2017/01/keysetup.png "ゆかりインストール")
-
-Store key in cache? (y/n)  
-と聞かれるのでyを入力してEnterを押します。
-
-すると
-
-![ゆかりインストール](https://www.pcgame-r18.jp/wp/wp-content/uploads/2017/01/keysetup_fin2.png "ゆかりインストール")
-
-login as:
-と表示されるのでコマンドプロンプトの右上の×を押して終了させます。
+> 旧来の pfwd（`pfwd_forykr\setup.bat`）方式は、WireGuard Portal に一度登録すると使えなくなります。pfwd を使う特別な事情がある場合のみ、[オンライン接続 - 旧方式（pfwd）について](Online-Connection#旧方式pfwdについて)を参照してください。
 
 【Everythingをインストールした場合】
 
