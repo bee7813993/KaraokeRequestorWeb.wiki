@@ -1,40 +1,63 @@
 # 目次
 
-- [TOP](Home)
-- [必要なもの](requires)
-- [再生可能形式](playableformat)
+- [TOP（ゆかりとは）](Home)
+
+**セットアップ（機材係・初回）**
+
+- [必要な機材・環境](requires)
+- [対応している再生形式](playableformat)
 - [インストール](install)
+- [オンライン接続](Online-Connection)
+- [オンラインアップデート](onlineupdate)
+- [クリーンインストール](クリーンインストール)
+
+**当日運用（機材係）**
+
 - [当日準備](prepare)
-- 画面説明
-    - [予約一覧](requestlist)
-    - [検索](search)
-    - [いろいろ予約](variousrequest)
-    - [リクエスト確認](requestconfirm)
-    - [Player](Player)
-    - [コメント](comment_screen)
-    - [接続情報表示](connectinfo)
-    - [設定](configure)
-- 各機能
-    - [オンライン接続](Online-Connection)
-    - [カラオケ配信切替](shopkaraoke)
-    - [小休止](pause)
-    - [オンラインアップデート](onlineupdate)
-    - [再生モード](playmode)
-    - [コメント表示](comment)
-    - [トップ画面メッセージ](message)
-    - [UI-v2(新しいUI)](UI-v2(新しいUI))
-    - [マイページ](マイページ)
-    - [りすたーDB検索](search_listerdb)
-    - [予約用曲リスト作成](otherlist)
+- [当日の運用（イベント中〜終了）](当日の運用)
+
+**参加者向け**
+
+- [参加者向けガイド](参加者向けガイド)
+- [マイページ](マイページ)
+
+**画面リファレンス**
+
+- [新しいUI（UI v2）](UI-v2(新しいUI))
+- [予約一覧](requestlist)
+- [検索](search)
+- [いろいろ予約](variousrequest)
+- [リクエスト確認](requestconfirm)
+- [Player](Player)
+- [コメント](comment_screen)
+- [接続情報表示](connectinfo)
+- [設定](configure)
+
+**機能リファレンス**
+
+- 接続・認証
     - [簡易認証](easyauth)
-    - [セットリスト機能](playedlist)
-    - [キーチェンジ](keychange)
-    - [別プレーヤー再生](otherplayer)
     - [別部屋URL](otherroom)
     - [ヘルプURL指定](helpurl)
+- 検索・リクエスト
+    - [りすたーDB検索](search_listerdb)
+    - [予約用曲リスト作成](otherlist)
+    - [URLリクエスト機能](urlrequest)
     - [リクエスト時ピッタリ移動](moveorder)
     - [表示優先度](prioritylist)
     - [見つからなかった曲リスト](notfoundlist)
+- 再生・演出
+    - [再生モード](playmode)
+    - [カラオケ配信切替](shopkaraoke)
+    - [小休止](pause)
+    - [キーチェンジ](keychange)
+    - [別プレーヤー再生](otherplayer)
+    - [コメント表示](comment)
+    - [トップ画面メッセージ](message)
     - [ビンゴ](bingo)
-    - [URLリクエスト機能](urlrequest)
+- 記録
+    - [セットリスト機能](playedlist)
+
+**困ったときは**
+
 - [よくある質問](faq)

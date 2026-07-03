@@ -1,5 +1,7 @@
 # Player操作画面
 
+> **Note:** 2026年春アップデート以降は[新しいUI（UI v2）](UI-v2(新しいUI))が標準です。UI v2 でのプレイヤー画面はそちらを参照してください。このページは従来UIの説明です。
+
 ## MPC用Player操作画面
 
 ![MPC用Player操作画面](../wiki/images/MPC_Player.png )
