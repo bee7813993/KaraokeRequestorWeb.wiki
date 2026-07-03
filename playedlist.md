@@ -7,7 +7,7 @@
 予約一覧画面の一番下に
 「リクエストリスト(CSV)のダウンロード」ボタンがあり、
 
-![セトリダウンロード](../wiki/images/requestlist_listdownload.png "CSVダウンロード")
+![セトリダウンロード](images/requestlist_listdownload.png "CSVダウンロード")
 
 それを押すと、CSV形式で
 「ファイル名」「歌った人」「コメント」

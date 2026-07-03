@@ -4,7 +4,7 @@
 
 上部メニューの「いろいろ予約」から選べます。
 
-![いろいろ予約メニュー](../wiki/images/variousrequest_menu.png "いろいろ予約メニュー")
+![いろいろ予約メニュー](images/variousrequest_menu.png "いろいろ予約メニュー")
 
 * ファイル検索
 機材PC内にあるカラオケ動画や音源を検索して予約します。（要は通常の持ち込みカラオケ検索）
@@ -33,35 +33,35 @@ Youtube等のURLで予約します。再生時はMPC-BEがストリーミング�
 「ゆかり」の設定の「アップ／ダウンロード先フォルダ」を設定しておきます。
 このフォルダはEverythingのファイル検索対象になっている必要があります。
 
-![いろいろ予約設定](../wiki/images/otherrequest_config.png "いろいろ予約設定")
+![いろいろ予約設定](images/otherrequest_config.png "いろいろ予約設定")
 
 ### 使用方法
 
 いろいろ予約の中の「ファイル転送」を押します。
-![いろいろ予約設定](../wiki/images/otherrequest_menu.png "いろいろ予約設定")
+![いろいろ予約設定](images/otherrequest_menu.png "いろいろ予約設定")
 
-![いろいろ予約設定](../wiki/images/otherrequest_filetrans_start.png "いろいろ予約設定")
+![いろいろ予約設定](images/otherrequest_filetrans_start.png "いろいろ予約設定")
 
 ファイルを選択して
 
-![いろいろ予約設定](../wiki/images/otherrequest_filetrans_setfile.png "いろいろ予約設定")
+![いろいろ予約設定](images/otherrequest_filetrans_setfile.png "いろいろ予約設定")
 
 送信ボタンを押すと
 
-![いろいろ予約設定](../wiki/images/otherrequest_filetrans_transfinish.png "いろいろ予約設定")
+![いろいろ予約設定](images/otherrequest_filetrans_transfinish.png "いろいろ予約設定")
 
 転送が終わるのを待つと、確認画面になるので、「リクエスト」を押すと
 
-![いろいろ予約設定](../wiki/images/otherrequest_filetrans_start.png "いろいろ予約設定")
+![いろいろ予約設定](images/otherrequest_filetrans_start.png "いろいろ予約設定")
 
 リクエスト確認画面になるのでファイル検索予約同様に予約できます。
 
-![いろいろ予約設定](../wiki/images/otherrequest_filetrans_requestconfirm.png "いろいろ予約設定")
+![いろいろ予約設定](images/otherrequest_filetrans_requestconfirm.png "いろいろ予約設定")
 
 リクエスト確認画面になるのでファイル検索予約同様に予約できます。
 
 
-![いろいろ予約設定](../wiki/images/otherrequest_filetrans_start.png "いろいろ予約設定")
+![いろいろ予約設定](images/otherrequest_filetrans_start.png "いろいろ予約設定")
 
 
 ## ニコニコ動画予約
@@ -70,23 +70,23 @@ Youtube等のURLで予約します。再生時はMPC-BEがストリーミング�
 ### 設定
 「ゆかり」の設定の「アップ／ダウンロード先フォルダ」を設定し、ニコニコ動画のユーザーIDとパスワードを設定します。
 
-![いろいろ予約設定](../wiki/images/otherrequest_config.png "いろいろ予約設定")
+![いろいろ予約設定](images/otherrequest_config.png "いろいろ予約設定")
 
 ### 使用方法
 
 いろいろ予約の中の「ニコニコ動を押します。
 
-![いろいろ予約設定](../wiki/images/otherrequest_menu.png "いろいろ予約設定")
+![いろいろ予約設定](images/otherrequest_menu.png "いろいろ予約設定")
 
 ニコニコ動画リクエストトップ面は
 
-![いろいろ予約設定](../wiki/images/nico_TOP.jpg "いろいろ予約設定")
+![いろいろ予約設定](images/nico_TOP.jpg "いろいろ予約設定")
 
 ニコニコ動画の動画ID smXXXXXを記入してDownloadボタンをおします。
 ダウンロードが完了するまでしばらく待ちます。（回線速度によっては何分も待つ）
 完了すると次のような画面になります。
 
-![いろいろ予約設定](../wiki/images/nico_downOK.png "いろいろ予約設定")
+![いろいろ予約設定](images/nico_downOK.png "いろいろ予約設定")
 
 「プレビュー」ダウンロードしてきた動画をプレビューできます（Safariブラウザでは動きません）  
 「リクエスト」ダウンロードしてきた動画をそのまま曲予約します。（以下の操作はほかの項目と同じ）  
@@ -97,17 +97,17 @@ Youtube等のURLで予約します。再生時はMPC-BEがストリーミング�
 
 「ファイルを選択」で手元の端末内の音源ファイルを選択します。（iPhone,iPadなどではDropBoxなどのオンラインストレージ上のものしか選択できません）
 
-![いろいろ予約設定](../wiki/images/nico_changeaudioset.png "いろいろ予約設定")
+![いろいろ予約設定](images/nico_changeaudioset.png "いろいろ予約設定")
 
 そして「音源差替」ボタンを押すと、差替え動画が出来上がり
 
-![いろいろ予約設定](../wiki/images/nico_chageaudio_fin.png "いろいろ予約設定")
+![いろいろ予約設定](images/nico_chageaudio_fin.png "いろいろ予約設定")
 
 前のページ同様「プレビュー」と「リクエスト」ができるようになります。  
 動画と音源のタイミングがずれているのは現状直せません。  
 このまま「リクエスト」を押すと
 
-![いろいろ予約設定](../wiki/images/nico_requestconfirm.png "いろいろ予約設定")
+![いろいろ予約設定](images/nico_requestconfirm.png "いろいろ予約設定")
 
 と音源差し替え後の動画ファイルで曲予約ができるようになります。
 
@@ -122,7 +122,7 @@ Youtube等のURLで予約します。再生時はMPC-BEがストリーミング�
 いろいろ予約の中の「URL（Youtube等）」を押します。
 URLを登録する画面になります。
 
-![いろいろ予約設定](../wiki/images/URL_request.png "いろいろ予約設定")
+![いろいろ予約設定](images/URL_request.png "いろいろ予約設定")
 
 「URL」にyoutubeの再生ページのURL  
 「曲名」にできれば曲名を書いて  

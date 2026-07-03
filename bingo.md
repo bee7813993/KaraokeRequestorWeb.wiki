@@ -20,14 +20,14 @@
 
 「ゆかり」の設定画面の
 
-![ビンゴ設定入り口](../wiki/images/bingo_config_entry.png)
+![ビンゴ設定入り口](images/bingo_config_entry.png)
 
 「ビンゴ表示機能」を「使用する」にして一度「設定反映」した後に、  
 「ビンゴ項目入力画面」のボタンを押す。
 
 「ビンゴ項目入力画面」
 
-![ビンゴ項目入力画面](../wiki/images/bingo_input_condition.png)
+![ビンゴ項目入力画面](images/bingo_input_condition.png)
 
 ビンゴの条件は、  
 「改行区切りのテキストファイル」  
@@ -66,18 +66,18 @@
 自動開放は、曲の再生が始まった時点で解放され、
 解放された番号は、予約一覧のコメント欄に表示されます。
 
-![ビンゴ](../wiki/images/bingo_opened_requestlist.png)
+![ビンゴ](images/bingo_opened_requestlist.png)
 
 ビンゴ番号を手動で開放する場合は、
 その曲のリスト操作メニュー
 
-![ビンゴ](../wiki/images/bingo_enter_inputopen.png)
+![ビンゴ](images/bingo_enter_inputopen.png)
 
 に一度設定画面に入っている管理者であれば「ビンゴ入力」にアクセスでき、
 
 手動入力画面
 
-![ビンゴ](../wiki/images/bingo_manualopen.png)
+![ビンゴ](images/bingo_manualopen.png)
 
 より、番号解放もしくは、取り消しができます。
 解放されたビンゴ番号は、曲が再生中になるまで表示されないので、
@@ -86,11 +86,11 @@
 参加者は、ビンゴ番号の確認に、予約一覧のコメント欄だけでなく、
 上部メニューの「Help等」→ 「ビンゴ結果表示」
 
-![ビンゴ](../wiki/images/bingo_resultmenu.png)
+![ビンゴ](images/bingo_resultmenu.png)
 
 より「ビンゴ結果表示画面」
 
-![ビンゴ](../wiki/images/bingo_resultlist.png)
+![ビンゴ](images/bingo_resultlist.png)
 
 で確認できます。この画面では番号が少ない順に表示されます。
 

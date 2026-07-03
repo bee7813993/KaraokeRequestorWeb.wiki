@@ -31,13 +31,13 @@ http://(ゆかりのホスト名)/search_listerdb.php
 <a href="search_listerdb.php?lister_dbpath=list\you\List_usb.sqlite3" class="btn btn-primary btn-block" > りすたーDB検索 </a>
 ```
 
-![りすたーDBトップ画面メッセージ設定](../wiki/images/listerdbconfig_topmessage.png "りすたーDBトップ画面メッセージ設定")
+![りすたーDBトップ画面メッセージ設定](images/listerdbconfig_topmessage.png "りすたーDBトップ画面メッセージ設定")
 
 のように設定します。
 
 するとトップ画面メッセージに（今回は検索画面メッセージ）
 
-![りすたーDBトップ画面メッセージ表示](../wiki/images/listerdb_show_topmessage.png "りすたーDBトップ画面メッセージ表示")
+![りすたーDBトップ画面メッセージ表示](images/listerdb_show_topmessage.png "りすたーDBトップ画面メッセージ表示")
 
 とりすたー検索画面へのリンクが表示されます。
 
@@ -56,11 +56,11 @@ http://(ゆかりのホスト名)/search_listerdb.php
 今回は、りすたーDB機能と今までのファイル検索機能の2つを有効にして、りすたーDB検索の方を下に表示、
 りすたーDBファイルを「list\you\List_usb.sqlite3」に置いた例になります
 
-![りすたーDB検索画面設定](../wiki/images/listerdb_config_searchpage.png "りすたーDB検索画面設定")
+![りすたーDB検索画面設定](images/listerdb_config_searchpage.png "りすたーDB検索画面設定")
 
 この設定をした状態で、「検索」画面を表示すると
 
-![りすたーDB検索画面表示](../wiki/images/listerdb_show_searchpage.png "りすたーDB検索画面表示")
+![りすたーDB検索画面表示](images/listerdb_show_searchpage.png "りすたーDB検索画面表示")
 
 りすたーDBを使用したファイル検索が上に、
 その下に、りすたーDBを使った検索画面が表示されます。
@@ -90,7 +90,7 @@ http://(ゆかりのホスト名)/search_listerdb.php
 ニコカラりすたーにより、作品名の先頭1文字の読みによって分類された情報を使って検索します。
 
 作品名インデックス検索画面
-![りすたーDBprogramIndex表示](../wiki/images/listerdb_use_programindex_top.png "りすたーDBProgramIndex表示")
+![りすたーDBprogramIndex表示](images/listerdb_use_programindex_top.png "りすたーDBProgramIndex表示")
 
 上の、「作品名」「歌手名」「検索（ファイル名など）」
 は別の検索方法のページへのリンクになります。
@@ -101,12 +101,12 @@ http://(ゆかりのホスト名)/search_listerdb.php
 
 「ゲーム」の「さ」を押してみるとこのようになります。（りすたーDBのまとめが不十分な例ですいません）
 
-![りすたーDBprogramIndexさ表示](../wiki/images/listerdb_use_programindex_sa.png "りすたーDBProgramIndexさ表示")
+![りすたーDBprogramIndexさ表示](images/listerdb_use_programindex_sa.png "りすたーDBProgramIndexさ表示")
 
 「さ」で始まる作品名一覧が出るので、
 「さくらシュトラッセOP」のボタンを押してみると
 
-![りすたーDBprogramIndexさくらシュトラッセ表示](../wiki/images/listerdb_use_programindex_sakurastreet.png "りすたーDBProgramIndexさくらシュトラッセ表示")
+![りすたーDBprogramIndexさくらシュトラッセ表示](images/listerdb_use_programindex_sakurastreet.png "りすたーDBProgramIndexさくらシュトラッセ表示")
 
 その作品の動画ファイルのリストが表示されます
 
@@ -127,11 +127,11 @@ http://(ゆかりのホスト名)/search_listerdb.php
 
 検索ワードに歌手名の一部を入力して、部分検索で検索もできます。
 
-![りすたーDB歌手名検索TOP](../wiki/images/listerdb_use_singer_top.png "りすたーDB歌手名検索TOP")
+![りすたーDB歌手名検索TOP](images/listerdb_use_singer_top.png "りすたーDB歌手名検索TOP")
 
 
 ### 検索（ファイル名）など
 
 ファイル名や、その他いろいろな検索条件で検索できる画面です。
 
-![りすたーDBさまざま検索TOP](../wiki/images/listerdb_use_filesearch_top.png "りすたーDBさまざま検索TOP")
+![りすたーDBさまざま検索TOP](images/listerdb_use_filesearch_top.png "りすたーDBさまざま検索TOP")

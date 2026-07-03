@@ -22,18 +22,18 @@ FileInfoListを使用すると、特定のフォルダ以下のファイルの�
 1. FileInfoListを起動して初期設定を行う。
 少なとも設定が必要なものは  
 「項目」  
-![](../wiki/images/othelist_FileInfoList_config_item.png)  
+![](images/othelist_FileInfoList_config_item.png)  
 「ファイル名」が少なくともチェックが必要  
 出力（HTML）  
-![](../wiki/images/othelist_FileInfoList_config_outputhtml.png)  
+![](images/othelist_FileInfoList_config_outputhtml.png)  
 ○○をリンクするのチェックはすべて外す  
 出力（共通）  
-![](../wiki/images/othelist_FileInfoList_config_outputcommon.png)  
+![](images/othelist_FileInfoList_config_outputcommon.png)  
 「ファイルの拡張子を出力する」にチェックが必要   
 その他の項目は見た目にかかわるところなので、お好みで設定してもらって構わないはずです。
 
 2. 対象の拡張子を指定して、フォルダを指定
-![](../wiki/images/othelist_FileInfoList_Searchmain.png)  
+![](images/othelist_FileInfoList_Searchmain.png)  
 「フィルター」の右のボックスに、カラオケ用のファイルだけが対象になるように拡張子を設定します。  
 とりあえず、Everythingに設定した  
 `*.mp4;*.avi;*.mkv;*.flv;*.mpg;*.mov;*.wmv,*.mp3;*.m4a;*.wav;*.wma;`    
@@ -42,12 +42,12 @@ FileInfoListを使用すると、特定のフォルダ以下のファイルの�
 すると、ファイル一覧のボックスに、フォルダ内のカラオケ用ファイルの一覧が表示されます。  
 
 3. HTMLファイル生成  
-![](../wiki/images/othelist_FileInfoList_OutPutHTML.png)  
+![](images/othelist_FileInfoList_OutPutHTML.png)  
 「出力」ボタンを押して、  
 HTMLファイルを 「ゆかり」のインストールフォルダの中のlistフォルダとかに置きます。  
 （インストール先を変えていなければ 'c:\xampp\htdocs\list' の中）  
 出来上がったHTMLファイルを（ダブルクリックなどして）表示させるとこのようになります  
-![](../wiki/images/othelist_FileInfoList_OutPutHTML_show.png)
+![](images/othelist_FileInfoList_OutPutHTML_show.png)
 
 4. トップページメッセージ用リンク生成  
 今作成したファイルリストをトップページから飛べるようにリンクを生成します。  
@@ -58,7 +58,7 @@ URLエンコード変換サイト  http://urlencode.net/
 にて左側のボックスに  
 `list/ゆーふうりんの今年の動画一覧.html`  
 と記入して「エンコード」ボタンを押します。  
-![](../wiki/images/othelist_URLEncode.png)  
+![](images/othelist_URLEncode.png)  
 すると、右側のボックスに  
 `list%2F%82%E4%81%5B%82%D3%82%A4%82%E8%82%F1%82%CC%8D%A1%94N%82%CC%93%AE%89%E6%88%EA%97%97.html`  
 と変換された文字列が出力されます。  
@@ -72,7 +72,7 @@ URLエンコード変換サイト  http://urlencode.net/
 <a href="list3replace.php?listurl=list%2F%82%E4%81%5B%82%D3%82%A4%82%E8%82%F1%82%CC%8D%A1%94N%82%CC%93%AE%89%E6%88%EA%97%97.html" > ゆーふうりんの今年の動画一覧 </a>
 </h1>
 ```
-![](../wiki/images/othelist_setTopPageMessage.png)    
+![](images/othelist_setTopPageMessage.png)    
 のように設定します。
 設定の意味は  
 ● `<h1> </h1>` ⇒ 文字の大きさの指定です。数字を大きくすると文字が小さくなります。  
@@ -83,22 +83,22 @@ URLエンコード変換サイト  http://urlencode.net/
 
 この設定を行った後、トップページ（予約一覧）を表示すると
 
-![](../wiki/images/othelist_TopPageshow.png)    
+![](images/othelist_TopPageshow.png)    
 
 リストへのリンクが表示され、
 
-![](../wiki/images/othelist_FileInfoList_listHTML_show.png)    
+![](images/othelist_FileInfoList_listHTML_show.png)    
 
 HTMLのファイル名のところがリンクになっています。
 
 ファイル名のリンクを押すと
 
-![](../wiki/images/othelist_listHTML_aftresearchresult.png)    
+![](images/othelist_listHTML_aftresearchresult.png)    
 
 ファイル検索画面になり、(`&backconfirm=1`指定ではこの画面を省略して次のリクエスト確認画面となる)  
 「リクエスト」ボタンを押すと
 
-![](../wiki/images/othelist_requestconfirm.png)  
+![](images/othelist_requestconfirm.png)  
 
 リクエスト確認画面になり、そこから予約できます。
 

@@ -5,7 +5,7 @@
 
 ## オンライン接続が有効な場合
 
-![接続情報](../wiki/images/connectinfo_online.png)
+![接続情報](images/connectinfo_online.png)
 
 「認証キーワード」：簡易認証が有効になっている際に表示され、未認証の端末からアクセスした際に必要なキーワードになります。  
 「オンライン版接続先」：オンライン接続用のURLとアクセス用QRコードが表示されます。
@@ -14,7 +14,7 @@
 
 ## オンライン接続が無効な場合
 
-![接続情報](../wiki/images/connectinfo_offline.png)
+![接続情報](images/connectinfo_offline.png)
 
 「接続用WIFI SSID」「接続用WIFI パスワード」：WIFIに接続するための情報を表示することができます。右の「変更」ボタンで入力した内容が保存され、次回表示時にも表示されるようになります。
 

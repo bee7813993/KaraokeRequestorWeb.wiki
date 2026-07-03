@@ -7,7 +7,7 @@ xampp
 ↓
 ゆかり
 ↓
-Everything, MPC-BE, foobar2000(ゆかり同梱なので設定のみ)
+MPC-BE, Everything
 
 となります。
 
@@ -18,29 +18,27 @@ Everything, MPC-BE, foobar2000(ゆかり同梱なので設定のみ)
 
 リンク先のダウンロードページ
 
-![image](https://github.com/user-attachments/assets/0a53af73-76b3-47b8-bbfc-67f7a8ee34c4)
+![xamppダウンロード](images/xampp_download.png "xamppダウンロード")
 
 から、PHPバージョンが8.0以上のもの（それ以下だとトラック検出機能等で不具合が確認されています）をダウンロード  
  （**PHP7以下は動作検証されていません**）
 
 
-* ゆかり https://github.com/bee7813993/KaraokeRequestorWeb/releases
+* ゆかり https://github.com/bee7813993/KaraokeRequestorWeb/releases/latest
 
-リンク先のダウンロードページ
+リンク先の最新リリースのページの下部にある「Assets」
 
-![xamppインストール](../wiki/images/yukari_download.png "xamppインストール")
+![ゆかりダウンロード](images/yukari_download.png "ゆかりダウンロード")
 
-から、一番新しいインストーラーをダウンロード
-
-* ゆかりすたー
-
-WinsowsApp https://apps.microsoft.com/store/detail/%E3%82%86%E3%81%8B%E3%82%8A%E3%81%99%E3%81%9F%E3%83%BC-4-nebula/9NPC1S45SNHB?hl=ja-jp&gl=jp
-よりインストール
+から、インストーラー「KaraokeRequestorWebSetup-X.X.X.exe」をダウンロード
 
 
 * MPC-BE https://sourceforge.net/projects/mpcbe/files/MPC-BE/Release%20builds/
 
 リンク先のダウンロードページ
+
+![MPC-BEダウンロード](images/MPCBE_download.png "MPC-BEダウンロード")
+
 から最新版のある「一番上のバージョン番号」の中の  
 インストーラー「MPC-BE.X.X.X.x64-installer.zip」
 をダウンロードする。
@@ -48,13 +46,12 @@ WinsowsApp https://apps.microsoft.com/store/detail/%E3%82%86%E3%81%8B%E3%82%8A%E
 基本的に 64bit版であるファイル名に「x64」がついているインストーラーを使用してください。  
 パフォーマンスに問題があるので、バージョン1.8以上の物を使用してください
 
-【以降なくてもいいかもしれないもの】
-
-* Everything http://www.voidtools.com/downloads/
+* Everything https://www.voidtools.com/downloads/  
+（[ゆかりすたー](search_listerdb)のデータベースで検索する場合は必須ではありませんが、インストールされていると便利です）
 
 リンク先のダウンロードページ
 
-![everythingインストール](../wiki/images/EverythingDownload.png "xamppインストール")
+![Everythingダウンロード](images/EverythingDownload.png "Everythingダウンロード")
 
 から、使用するOSで動作するInstallerをダウンロード。
 
@@ -66,48 +63,29 @@ WinsowsApp https://apps.microsoft.com/store/detail/%E3%82%86%E3%81%8B%E3%82%8A%E
 ダウンロードしたセットアッププログラムを実行します。  
 セットアップ中の機能選択では、最低限ApacheとPHPにチェックが入っていれば問題ないです。(多くてもおそらく問題ない)
 
-![xamppインストール](../wiki/images/xampp_setup.png "xamppインストール")
+![xamppインストール](images/xampp_setup.png "xamppインストール")
 
 xamppが標準の「c:\xampp」にインストールされているとして、以降のセットアップの説明をします。
 
-QRコードが表示されない場合は以下の修正をします。
-#### php.iniの編集
- 
-C:\xampp\php にある php.ini ファイル
-
-![xamppインストール](../wiki/images/xampp_phpini_loc.png "xamppインストール")
- 
-を開き
-
-`;extension=gd`
-の行を先頭の`;`を削除し
-`extension=gd`
-に変更し保存します。  
-
-![xamppインストール](../wiki/images/xampp_phpini_editbefore.png "xamppインストール")   
-↓  
- ![xamppインストール](../wiki/images/xampp_phpini_editafter.png "xamppインストール")
-
-この修正をした後xamppのApacheのStop→Startが必要です
 ### ゆかり
 
 ダウンロードしたインストーラーを実行します。  
 インストール先の指定では、先ほどxamppをインストールしたフォルダ以下のhtdocsフォルダを指定します。(xamppのインストール先を標準のインストール先から変えていない場合は最初から入っている値を使用できる)
 
-![ゆかりインストール](../wiki/images/yukari_setup.png "ゆかりインストール")
+![ゆかりインストール](images/yukari_setup.png "ゆかりインストール")
 
 
-## MPC-BE
+### MPC-BE
 
 MPC-BEのセットアッププログラムを実行しインストール。  
 「コンポーネントの選択」にて「MPC Video Renderer」を選択します。
-![ゆかりインストール](../wiki/images/MPC-BE_InstallerSelect.png "ゆかりインストール")
+![ゆかりインストール](images/MPC-BE_InstallerSelect.png "ゆかりインストール")
 
 
-### 設定
+#### 設定
 「再生」設定で、再生を1回に設定
 
-![ゆかりインストール](../wiki/images/MPC-BEconfig1.png "ゆかりインストール")
+![ゆかりインストール](images/MPC-BEconfig1.png "ゆかりインストール")
 
 「プレーヤー」設定で  
 「終了時のPnS拡大率を記憶」  
@@ -136,7 +114,7 @@ MPC-BEのセットアッププログラムを実行しインストール。
 
 「映像」の設定で「ビデオレンダラー」として「MPC Video Renderer」を選択。
 
-![ゆかりインストール](../wiki/images/MPC-BE_VideoRenderer.png "ゆかりインストール")
+![ゆかりインストール](images/MPC-BE_VideoRenderer.png "ゆかりインストール")
 
 
 【再生が重く感じるPCの場合は】  
@@ -153,65 +131,13 @@ MPC-BEのセットアッププログラムを実行しインストール。
 
 「音声」の設定で「音声レンダラー」として「MPC Audio Renderer」を選択。
 
-![ゆかりインストール](../wiki/images/MPC-BE_AudioRenderer.png "ゆかりインストール")
+![ゆかりインストール](images/MPC-BE_AudioRenderer.png "ゆかりインストール")
 
 
 「OK」もしくは「適用」で設定を反映させると、  
 Windows ファイアウォールの設定画面が出るので、両方のネットワークを通信許可するようにチェックを入れて「アクセスを許可する」ボタンを押す。
 
-![ゆかりインストール](../wiki/images/MPCFW.jpg "ゆかりインストール")
-
-### foobar2000
-
-「ゆかり」に同梱しているので設定のみになります。
-
-#### 設定
-
-本ツールを解凍したところ(c:\xampp\htdocs)にある「foobar2000」フォルダの中に「foobar2000.exe」という実行ファイルがあるのでダブルクリックで起動する。
-
-![ゆかりインストール](../wiki/images/foobar_location.png "ゆかりインストール")
-
-初回起動の場合、Windows ファイアウォールの設定画面が出るので、両方のネットワークを通信許可するようにチェックを入れて「アクセスを許可する」ボタンを押す。(2回目以降は出ないはず)
-
-![ゆかりインストール](../wiki/images/foobarFW.jpg "ゆかりインストール")
-
-起動画面
-
-![ゆかりインストール](../wiki/images/foobar_start.png "ゆかりインストール")
-
-（実運用時はfoobar2000のウィンドウを表示したい画面で最大化しておく）
-
-Livrary→Configureを選択して設定画面を出し、  
-Lyrics Art→「歌詞１」の設定を表示  
-「フォント」の設定で手持ちのフォントを設定する。  
-
-![ゆかりインストール](../wiki/images/foobar_font.png "ゆかりインストール")
-
-Playback→Outputを選択して、  
-Deviceが「DS：プライマリサウンドドライバー」になっていなければ「DS：プライマリサウンドドライバー」を選択  
-（もしくは、再生したいサウンドデバイスを設定）
-
-![ゆかりインストール](../wiki/images/foobar_audiooutput.png "ゆかりインストール")
-
-Lyrics Art→画像タブ→追加ボタンを押して  
-Filename formatに「 $replace(%path%,%filename_ext%,)%filename%\* 」がなければ、「追加」ボタンを押して追加
-
-![ゆかりインストール](../wiki/images/foobar_addart1.png "ゆかりインストール")
-
-特に背景が指定されていないオーディオファイルを再生する際に背景画像を表示したい場合  
-画像があるフォルダをFilename formatに記入してOK
-
-(例 C:\Users\Public\Pictures\ のフォルダを指定)
-
-![ゆかりインストール](../wiki/images/foobar_addart2.png "ゆかりインストール")
-
-### オンライン接続用のセットアップ
-
-参加者を外部ネットワークから接続させたい場合、現在は **WireGuard Portal** 方式を使用します。セットアップ手順は → [オンライン接続](Online-Connection)
-
-> 旧来の pfwd（`pfwd_forykr\setup.bat`）方式は、WireGuard Portal に一度登録すると使えなくなります。pfwd を使う特別な事情がある場合のみ、[オンライン接続 - 旧方式（pfwd）について](Online-Connection#旧方式pfwdについて)を参照してください。
-
-【Everythingをインストールした場合】
+![ゆかりインストール](images/MPCFW.jpg "ゆかりインストール")
 
 ### Everything
 
@@ -223,13 +149,13 @@ Filename formatに「 $replace(%path%,%filename_ext%,)%filename%\* 」がなけ�
 対象の動画ファイルだけが検索できるように設定する。
 「検索データ」→「NTFS」の設定ですべてのドライブで「データベースに含める」のチェックを外す。(意図しない場所にあるファイルが検索されないようにするため)
 
-![ゆかりインストール](../wiki/images/Everything_Setting1.png "ゆかりインストール")
+![ゆかりインストール](images/Everything_Setting1.png "ゆかりインストール")
 
 「検索データ」→「フォルダ」の設定に、動画が入っているディスク＆フォルダを追加する。  
 後でディスクを追加したときは、ここに追加設定をする。  
 「ゆかり」の設定の「ダウンロードフォルダ」に設定したフォルダもここに追加し、「時間間隔毎に更新」→「3分」程度に設定する
 
-![ゆかりインストール](../wiki/images/everythingpath.jpg "ゆかりインストール")
+![ゆかりインストール](images/everythingpath.jpg "ゆかりインストール")
 
 「検索データ」→「除外」設定の中の「検索対象を以下のファイルのみに制限する」の欄に、  
 動画の拡張子を設定する。  
@@ -237,20 +163,26 @@ Filename formatに「 $replace(%path%,%filename_ext%,)%filename%\* 」がなけ�
 `*.mp4;*.avi;*.mkv;*.flv;*.mpg;*.mov;*.wmv,*.mp3;*.m4a;*.wav;*.wma`  
 ほかのファイル形式とかあるならそれも追記する。  
 
-![ゆかりインストール](../wiki/images/Everything_Setting3.png "ゆかりインストール")
+![ゆかりインストール](images/Everything_Setting3.png "ゆかりインストール")
 
 「HTTPサーバ」設定の中の  
 「HTTPサーバを有効」にチェック  
 「HTTPサーバポート」に「81」を指定  
 「HTTPのダウンロードファイルを許可する」はチェックをするとプレビュー機能が一部使えるようになります(任意)  
 
-![ゆかりインストール](../wiki/images/everythin_http.jpg "ゆかりインストール")
+![ゆかりインストール](images/everythin_http.jpg "ゆかりインストール")
 
 「OK」もしくは「適用」で設定を反映させると、  
 Windows ファイアウォールの設定画面が出るので、両方のネットワークを通信許可するようにチェックを入れて「アクセスを許可する」ボタンを押す。(Windows標準じゃないファイアウォールソフトが入っている場合は別のところで設定する必要がある。いかに出てくるファイアウォールの内容も同様)
 
-![ゆかりインストール](../wiki/images/everythingFW.jpg "ゆかりインストール")
+![ゆかりインストール](images/everythingFW.jpg "ゆかりインストール")
 
+
+### オンライン接続用のセットアップ
+
+参加者を外部ネットワークから接続させたい場合、現在は **WireGuard Portal** 方式を使用します。セットアップ手順は → [オンライン接続](Online-Connection)
+
+> 旧来の pfwd（`pfwd_forykr\setup.bat`）方式は、WireGuard Portal に一度登録すると使えなくなります。pfwd を使う特別な事情がある場合のみ、[オンライン接続 - 旧方式（pfwd）について](Online-Connection#旧方式pfwdについて)を参照してください。
 
 ### オンラインアップデート
 
@@ -266,6 +198,62 @@ Windows ファイアウォールの設定画面が出るので、両方のネッ
 ![image](https://github.com/user-attachments/assets/21cbe549-07fd-4d83-9900-83ed17b5c18e)
 
 
+
+# 合わせてセットアップするもの
+
+以下は任意機能ですが、ほぼ全員が使用する機能なので合わせてセットアップしておくことをお勧めします。それぞれのページの手順を参照してください。
+
+* **ゆかりすたー**（曲情報データベース作成アプリ）  
+[Microsoft Store](https://apps.microsoft.com/store/detail/%E3%82%86%E3%81%8B%E3%82%8A%E3%81%99%E3%81%9F%E3%83%BC-4-nebula/9NPC1S45SNHB?hl=ja-jp&gl=jp) からインストールします。作成したデータベースを使った検索の設定は → [りすたーDB検索](search_listerdb)
+
+* **キーチェンジ**（再生時にキー（音程）を変更できるようにする）  
+SHINTAさん作の「簡易キーチェンジャー」のセットアップと「ゆかり」の設定が必要です → [キーチェンジ](keychange)
+
+* **コメント表示**（コメントを再生画面に流せるようにする）  
+SHINTAさん作の「ゆっこビュー」のセットアップと「ゆかり」の設定が必要です → [コメント表示機能](comment)
+
+# mp3＋歌詞ファイル方式を使う場合（foobar2000の設定）
+
+動画ファイルではなく、mp3等の音楽ファイル＋タイムタグ付き歌詞ファイルで再生する方式（[対応している再生形式](playableformat)参照）を使用したい場合のみ設定します。
+foobar2000は「ゆかり」に同梱しているので設定のみになります。
+
+本ツールを解凍したところ(c:\xampp\htdocs)にある「foobar2000」フォルダの中に「foobar2000.exe」という実行ファイルがあるのでダブルクリックで起動する。
+
+![ゆかりインストール](images/foobar_location.png "ゆかりインストール")
+
+初回起動の場合、Windows ファイアウォールの設定画面が出るので、両方のネットワークを通信許可するようにチェックを入れて「アクセスを許可する」ボタンを押す。(2回目以降は出ないはず)
+
+![ゆかりインストール](images/foobarFW.jpg "ゆかりインストール")
+
+起動画面
+
+![ゆかりインストール](images/foobar_start.png "ゆかりインストール")
+
+（実運用時はfoobar2000のウィンドウを表示したい画面で最大化しておく）
+
+Library→Configureを選択して設定画面を出し、  
+Lyrics Art→「歌詞１」の設定を表示  
+「フォント」の設定で手持ちのフォントを設定する。  
+
+![ゆかりインストール](images/foobar_font.png "ゆかりインストール")
+
+Playback→Outputを選択して、  
+Deviceが「DS：プライマリサウンドドライバー」になっていなければ「DS：プライマリサウンドドライバー」を選択  
+（もしくは、再生したいサウンドデバイスを設定）
+
+![ゆかりインストール](images/foobar_audiooutput.png "ゆかりインストール")
+
+Lyrics Art→画像タブ→追加ボタンを押して  
+Filename formatに「 $replace(%path%,%filename_ext%,)%filename%\* 」がなければ、「追加」ボタンを押して追加
+
+![ゆかりインストール](images/foobar_addart1.png "ゆかりインストール")
+
+特に背景が指定されていないオーディオファイルを再生する際に背景画像を表示したい場合  
+画像があるフォルダをFilename formatに記入してOK
+
+(例 C:\Users\Public\Pictures\ のフォルダを指定)
+
+![ゆかりインストール](images/foobar_addart2.png "ゆかりインストール")
 
 # 次のステップ
 

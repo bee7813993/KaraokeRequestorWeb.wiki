@@ -10,7 +10,7 @@
 「コメントサーバー設定」 ”http://localhost/cms/r.php” を設定。
 「ルーム名」コメント表示アプリのRoomに設定する値を決めて入力。半角英数字8文字まで。何を指定しても動作は変わらないので適当な数字でも入れておいてください。
 
-![コメント設定](../wiki/images/comment_config.png)
+![コメント設定](images/comment_config.png)
 
 SHINTAさん作の「ゆっこビュー」を使用します。  
 https://shinta.coresv.com/software/yukkoview2-jpn/  

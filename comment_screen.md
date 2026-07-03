@@ -24,13 +24,13 @@
 
 予約一覧画面のコメント編集画面
 
-![コメント編集](../wiki/images/requestlist_commentedit.png)
+![コメント編集](images/requestlist_commentedit.png)
 
 にてレスで入力した内容は、その曲が再生中の場合に限り即座に画面上に流れます。
 
 また、上部メニューの「コメント」より
 コメント送信画面
 
-![コメント送信](../wiki/images/comment_screen.png)
+![コメント送信](images/comment_screen.png)
 
 より、色や文字の大きさなどを指定して、いつでも画面上にコメントを流すことができるようになっています。

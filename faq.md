@@ -16,7 +16,7 @@
 ほかのソフトがwebサーバが使うTCP80番ポートを握っているかもしれません。
 Skypeが握っていることがよくあるので、設定で80番を使う設定を外して
 
-![faqskype](../wiki/images/skype_webconfig.jpg)
+![faqskype](images/skype_webconfig.jpg)
 
 skypeを一度停止して起動。
 
@@ -26,7 +26,7 @@ netstat -b -n -a -p TCP
 TCP         0.0.0.0:80
 のある行の次の行に書いているのが掴んでいるので、そのプログラムを何らかの方法で止める。
 
-![faqskype](../wiki/images/netstat80.png)
+![faqskype](images/netstat80.png)
 
 「所有者情報が取得できません」などと表示されて、
 掴んでいるプログラムがnetstatでもわからない場合はサービスで起動しているプログラムが動作しているかもしれません。
@@ -54,13 +54,13 @@ xamppの設定で、apacheがServiceとして動作するような設定にな�
 
 管理者としてxamppを起動して
 
-![xampp service Enabled](../wiki/images/xamppserviceenabled.png)
+![xampp service Enabled](images/xamppserviceenabled.png)
 
 このように、Serviceのところに緑のチェックが入っているとServiceとして動作しています。
 
 この状態ではうまく動作しないので、チェックの部分をもう一度押して
 
-![xampp service Enabled](../wiki/images/xamppservicedisabled.png)
+![xampp service Enabled](images/xamppservicedisabled.png)
 
 Serviceのところに赤い×マークが入る状態にしてください。
 

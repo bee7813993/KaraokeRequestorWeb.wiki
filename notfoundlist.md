@@ -10,13 +10,13 @@
 
 もしくは検索画面で「探して見つからなかった曲があったら教えてください」ボタン
 
-![](../wiki/images/notfoundlist1.png )
+![](images/notfoundlist1.png )
 
 を押すと見つからなかった曲登録＆一覧画面に入ります。
 
 見つからなかった曲登録＆一覧画面
 
-![](../wiki/images/notfoundlist2.png )
+![](images/notfoundlist2.png )
 
 
 内容の下のテキスト入力エリアに、見つからなかった曲の情報として
@@ -29,7 +29,7 @@
 曲の準備ができて使えるようになると「状況」が「未確認」から「発見！リクエスト可能」に変わって、
 「検索結果へのリンク」が現れます。
 
-![](../wiki/images/notfoundlist3.png )
+![](images/notfoundlist3.png )
 
 「検索結果へのリンク」を押すとその曲が見つかる検索結果画面になるので、
 そこから歌う曲としてリクエストができるようになります。
@@ -37,16 +37,16 @@
 機材係じゃなくて、一般参加者の方でもこの曲あるはずと思った曲があったら検索ワードを教えてあげてください。
 見つけられる曲の検索ワードが分かったら見つからなかった曲一覧の「変更」ボタンを押して、
 
-![](../wiki/images/notfoundlist4.png )
+![](images/notfoundlist4.png )
 
 「検索ワード」に見つけることができる検索ワードを入力
 「状況」を「発見！リクエスト可能」に変更、(コメントとかはご自由にどうぞ)
 
-![](../wiki/images/notfoundlist5.png )
+![](images/notfoundlist5.png )
 
 して「変更」ボタンを押すと内容が見つからなかった曲一覧に反映されます。
 
-![](../wiki/images/notfoundlist6.png )
+![](images/notfoundlist6.png )
 
 
 

@@ -69,7 +69,7 @@ WireGuard Portal で `.conf` を生成し、WireGuard for Windows にインポ�
 
 ## STEP 2. ゆかり（xampp / Apache）を起動する
 
-通常の当日準備と同じです（[当日準備](https://github.com/bee7813993/KaraokeRequestorWeb/wiki/prepare) も参照）。
+通常の当日準備と同じです（[当日準備](prepare) も参照）。
 
 1. xampp Control Panel を起動
 2. **Apache** の「Start」を押し、ステータスが緑になることを確認
@@ -116,7 +116,7 @@ WireGuard Portal で `.conf` を生成し、WireGuard for Windows にインポ�
 ## STEP 5. オフ開催を開始する
 
 リクエストが入ったら、いつも通り設定画面 →「自動実行開始、停止ページへ」→「Start」で再生開始してください。
-（このあたりは [当日準備](https://github.com/bee7813993/KaraokeRequestorWeb/wiki/prepare) と同じです）
+（このあたりは [当日準備](prepare) と同じです）
 
 ---
 
@@ -129,7 +129,7 @@ WireGuard のトンネルは PC 再起動で切れます。再開手順：
 3. ゆかりのオンライン接続設定ページで「接続ステータス」が **オンライン接続: OK** ／ **WireGuard: 実行中** になっていることを確認
 
 毎回手動が面倒な場合は、WireGuard で `wg-client_[ポート番号]` を右クリック →「プロパティ」→「コンピューターの起動時にトンネルを有効化」にチェックを入れておけば自動接続できます。
-xampp も「Autostart of modules」と Startup フォルダのショートカット併用で自動起動可能です（[当日準備の xampp 項](https://github.com/bee7813993/KaraokeRequestorWeb/wiki/prepare#xampp) 参照）。
+xampp も「Autostart of modules」と Startup フォルダのショートカット併用で自動起動可能です（[当日準備の xampp 項](prepare#xampp) 参照）。
 
 ---
 
@@ -253,4 +253,4 @@ WireGuard Portal が利用できるようになる前は、ゆかり本体に同
 
 ### 旧方式のさらに古い情報
 
-旧来の wiki 各ページに pfwd 関連の記述が点在しています（[当日準備](https://github.com/bee7813993/KaraokeRequestorWeb/wiki/prepare)、[接続情報表示](https://github.com/bee7813993/KaraokeRequestorWeb/wiki/connectinfo) 等）。これらは順次このページに集約していく予定です。
+旧来の wiki 各ページに pfwd 関連の記述が点在しています（[当日準備](prepare)、[接続情報表示](connectinfo) 等）。これらは順次このページに集約していく予定です。

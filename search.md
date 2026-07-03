@@ -14,9 +14,9 @@ anison.info のサイトの情報を参照するのでそのサイトに登録�
 * アップロード予約
 手持ちの端末(スマホやPCなど)の中の動画をアップロードして予約します。
 事前に機材PCにHDDをつないでおかなくてもカラオケ動画(もしくは音楽のみで手元に歌詞カードを用意)を持っていればそれを使うことができます。
-ニコニコ動画にある動画を歌いたい場合等、オフ会当日に手元でダウンロードしてきて、その動画をアップロードして予約すれば使用できます。
+動画投稿サイトにある動画を歌いたい場合等、オフ会当日に手元でダウンロードしてきて、その動画をアップロードして予約すれば使用できます。
 * URL予約
-youtubeやニコニコ動画にある動画はダウンロードしなくても、URLを登録して流すことができます。
+youtube等にある動画はダウンロードしなくても、URLを登録して流すことができます。
 
 ここでは、機材PCに接続したディスクの中の動画等を検索して予約する、
 「人物（歌手名、その他楽曲製作者）、ブランド名、作品名検索、曲名よみがな検索」
@@ -92,29 +92,29 @@ anison.info 検索で説明します。
 
 画面の上部メニューにある「検索」ボタンをクリックすると、検索用の画面になります。
 
-![検索TOP](../wiki/images/search_TOP.png "検索TOP")
+![検索TOP](images/search_TOP.png "検索TOP")
 
 ###  人物（歌手名、その他楽曲製作者）、ブランド名、作品名、曲名よみがな検索
 
 例として「ういんどみる」でブランド検索をしてみると、（読み仮名の一部でもいいので「ういんどみ」で検索しても同じ結果になります）
 
-![検索](../wiki/images/search_mkrlist.png "検索")
+![検索](images/search_mkrlist.png "検索")
 
 正式ブランド名候補一覧画面が表示され、(右の詳細情報リンクで詳細が確認できます。同名の項目がたくさんあるときなど確認できます)
 
 「ういんどみる」を押すと、作品一覧が表示され （このタイトル一覧は曲の有り無しかかわらず出てきます）
 
-![検索](../wiki/images/search_mkrtitlelist.png "検索")
+![検索](images/search_mkrtitlelist.png "検索")
 
 この中から「結い橋詰めちゃいましたPRO」を押してみると、
 その作品で使用されている曲名の一覧が表示されます。
 
-![検索](../wiki/images/search_mkrtitle_songnamelist.png "検索")
+![検索](images/search_mkrtitle_songnamelist.png "検索")
 
 検索で見つかった「Precious flap」を押してみると、
 曲名「Precious flap」 で検索した結果が表示されます。
 
-![検索](../wiki/images/search_mkrtitle_songnamefilelist.png "検索")
+![検索](images/search_mkrtitle_songnamefilelist.png "検索")
 
 検索結果で、選びたいファイルに対応する「リクエスト」ボタンを押すと、
 [リクエスト確認画面](requestconfirm)に移動します。
@@ -123,13 +123,13 @@ anison.info 検索で説明します。
 
 検索トップ画面
 
-![検索TOP](../wiki/images/search_TOP.png "検索TOP")
+![検索TOP](images/search_TOP.png "検索TOP")
 
 の、ファイル名検索の「検索ワード」にキーワードを入れ(少なくとも曲名はファイル名に含まれるはず)
 
 曲名「Precious flap」で検索してみると、
 「Precious flap」を含むファイルの一覧が表示されます。
 
-![検索](../wiki/images/search_mkrtitle_songnamefilelist.png "検索")
+![検索](images/search_mkrtitle_songnamefilelist.png "検索")
 
 以下、人物（歌手名、その他楽曲製作者）、ブランド名、作品名、曲名よみがな検索の後半と同じ手順でリクエストできます。

@@ -4,7 +4,7 @@
 
 ## ファイル検索後の確認画面
 
-![検索](../wiki/images/requsetconfirm_normal.png "検索")
+![検索](images/requsetconfirm_normal.png "検索")
 
 リクエスト確認画面
 
@@ -17,14 +17,14 @@
 
 予約一覧画面に反映されてリクエスト完了です。
 
-![検索](../wiki/images/requestconfirm_songnamefilerequestresult.png "検索")
+![検索](images/requestconfirm_songnamefilerequestresult.png "検索")
 
 ## youtube URL予約
 
 いろいろ予約の中の「URL（Youtube等）」を押します。
 URLを登録する画面になります。
 
-![いろいろ予約設定](../wiki/images/URL_request.png "いろいろ予約設定")
+![いろいろ予約設定](images/URL_request.png "いろいろ予約設定")
 
 「URL」にyoutubeの再生ページのURL  
 「曲名」にできれば曲名を書いて  
@@ -36,6 +36,6 @@ URLを登録する画面になります。
 自分が歌う番の前の人が歌い始めたあたりでもう一度予約一覧を確認して、次に歌いたい曲が順番どおりになっているか確認してください。  
 もしも、順番がずれていたらまたボタンで順番を直しておいてください。  
 
-![検索](../wiki/images/requsetconfirm_songnamefilerequestresult_move.png "検索")
+![検索](images/requsetconfirm_songnamefilerequestresult_move.png "検索")
 
 順番の移動や削除がいくらでもできるので、前の人が予約するのを待つ必要は全然ありません。
