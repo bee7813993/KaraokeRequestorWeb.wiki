@@ -4,6 +4,8 @@
 
 > **対象バージョン：** 以下はUI v2（2026年春アップデート以降の標準UI）の説明です。旧UIをお使いの場合は末尾の「[旧UIでの操作](#旧uiでの操作)」を参照してください。
 
+![Player操作画面](images/guide_player.png "Player操作画面")
+
 ## NOW PLAYING / NEXT カード
 
 画面上部に再生中の曲（NOW PLAYING）と次の曲（NEXT）がカードで表示されます。
