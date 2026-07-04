@@ -33,6 +33,47 @@
 | ファイル名検索（Everything） | Everythingを使った従来のファイル名検索 |
 | 外部検索（anison.info / banditの隠れ家）（Everything） | 外部サイトを使った検索。設定「インターネット接続」が「使用しない」の場合は、チェックしていても表示されません |
 
+## 設定: ゆかりすたー一覧へのリンクを表示する
+
+ゆかりすたーが生成する曲一覧ページ（新着・カテゴリー別など）へのボタンを検索画面に表示するには、「**検索画面表示メッセージ**」を使います。
+
+1. 「検索画面に表示する項目」で「**検索画面表示メッセージ**」を表示にします。
+2. [設定画面](configure)の「トップ画面メッセージの設定」→「**検索画面表示メッセージ**」に、以下のHTMLを設定します。（`#yukarihost#` の部分はホスト名に自動で置き換わります）
+
+```html
+【ゆかりすたー 4 NEBULA 一覧】<br>
+<div class="container px-2">
+  <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-2">
+    <div class="col">
+      <a href="list/List_index_New.php?yukarihost=#yukarihost#" class="btn btn-secondary btn-sm w-100 py-1">新着</a>
+    </div>
+    <div class="col">
+      <a href="list/index.php?yukarihost=#yukarihost#" class="btn btn-secondary btn-sm w-100 py-1">カテゴリー別</a>
+    </div>
+    <div class="col">
+      <a href="list/List_index_Series.php?yukarihost=#yukarihost#" class="btn btn-secondary btn-sm w-100 py-1">シリーズ別</a>
+    </div>
+    <div class="col">
+      <a href="list/List_index_Season.php?yukarihost=#yukarihost#" class="btn btn-secondary btn-sm w-100 py-1">期別</a>
+    </div>
+    <div class="col">
+      <a href="list/List_index_Period.php?yukarihost=#yukarihost#" class="btn btn-secondary btn-sm w-100 py-1">年代別</a>
+    </div>
+    <div class="col">
+      <a href="list/List_index_Artist.php?yukarihost=#yukarihost#" class="btn btn-secondary btn-sm w-100 py-1">歌手別</a>
+    </div>
+    <div class="col">
+      <a href="list/List_index_Composer.php?yukarihost=#yukarihost#" class="btn btn-secondary btn-sm w-100 py-1">作曲者別</a>
+    </div>
+    <div class="col">
+      <a href="list/List_index_Tag.php?yukarihost=#yukarihost#" class="btn btn-secondary btn-sm w-100 py-1">タグ別</a>
+    </div>
+  </div>
+</div>
+```
+
+すると、検索画面の上部に【ゆかりすたー 4 NEBULA 一覧】のボタン群が表示されるようになります。
+
 ## 検索画面での使い方
 
 検索画面全体の使い方は → [検索](search)
@@ -44,7 +85,7 @@
 
 ![作品名インデックス検索](images/search_program_index.png "作品名インデックス検索")
 
-- **【ゆかりすたー 4 NEBULA 一覧】** … ゆかりすたーが生成する曲一覧ページ（**新着・カテゴリー別・シリーズ別・期別・年代別・歌手別・作曲者別・タグ別**）に飛べます。一般／成人向けの区分にも対応しています。一覧から曲を選ぶとリクエスト確認画面へ進めます。
+- **【ゆかりすたー 4 NEBULA 一覧】**（上記の「検索画面表示メッセージ」を設定した場合） … ゆかりすたーが生成する曲一覧ページ（**新着・カテゴリー別・シリーズ別・期別・年代別・歌手別・作曲者別・タグ別**）に飛べます。一般／成人向けの区分にも対応しています。一覧から曲を選ぶとリクエスト確認画面へ進めます。
 
 ![ゆかりすたー 4 NEBULA 一覧（カテゴリー別）](images/listerdb_index_category.png "ゆかりすたー 4 NEBULA 一覧（カテゴリー別）")
 
