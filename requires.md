@@ -37,6 +37,7 @@ HDMIの切り替えで動画再生とカラオケ配信を自動で切り替え�
 - Everything Search Engine : ファイル検索ソフトとして http://www.voidtools.com/
 - MediaPlayerClassic-BE : 動画再生ソフトとして http://sourceforge.net/projects/mpcbe/
     (MPC-HCだとyoutube直接再生とかが動作しなかった)
+    キー変更を使う場合は、Easy Key Changer を同梱した配布版が簡単です（[インストール](install)で説明します）
 - foobar2000 : 音楽Player（「ゆかり」に同梱。mp3＋タイムタグ付き歌詞ファイル方式を使う場合のみ設定） https://www.foobar2000.org/
 
 ## ネットワーク環境
@@ -44,4 +45,5 @@ HDMIの切り替えで動画再生とカラオケ配信を自動で切り替え�
 参加者の端末を機材PCと同じネットワークに接続させる（ローカル接続）か、
 インターネット経由で接続できるようにする「オンライン接続」が使用できます。
 
-オンライン接続の手順は → [オンライン接続](Online-Connection)
+- オンライン接続の手順は → [オンライン接続](Online-Connection)
+- ローカル接続の手順は → [ローカル接続（オフライン運用）](ローカル接続)
