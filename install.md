@@ -33,7 +33,22 @@ MPC-BE, Everything
 から、インストーラー「KaraokeRequestorWebSetup-X.X.X.exe」をダウンロード
 
 
-* MPC-BE https://sourceforge.net/projects/mpcbe/files/MPC-BE/Release%20builds/
+* MPC-BE
+
+MPC-BEには2つの入手先があります。**キー変更（[キーチェンジ](keychange)）を使う場合は「Easy Key Changer 同梱版」がおすすめです。**（キーチェンジはほぼ全員が使用する機能です）
+
+**A. Easy Key Changer 同梱版**  
+https://github.com/bee7813993/MPC-BE/releases/tag/v1.9.1.14_ekc
+
+「ゆかり」の開発者が MPC-BE 1.9.1 をベースにビルドしたもので、SHINTAさん作の **Easy Key Changer**（Ver 1.17C）を作者の許諾を得て同梱しています。
+インストーラーのチェック1つでキー変更が使えるようになり、従来必要だった LAV Filters・ffdshow Audio Processor の追加導入が不要です。
+MPC-BE 本体としての使い方・設定は、以降の説明のとおりで公式版と変わりません。
+
+ページ下部の「Assets」から `MPC-BE.1.9.1.14.x64.exe`（インストーラー）をダウンロードします。**64bit版のみの提供です。**
+（インストールせずに使うポータブル版 `MPC-BE.1.9.1.14.x64.7z` もあります → [キーチェンジ](keychange)）
+
+**B. 公式版**  
+https://sourceforge.net/projects/mpcbe/files/MPC-BE/Release%20builds/
 
 リンク先のダウンロードページ
 
@@ -45,6 +60,17 @@ MPC-BE, Everything
 
 基本的に 64bit版であるファイル名に「x64」がついているインストーラーを使用してください。  
 パフォーマンスに問題があるので、バージョン1.8以上の物を使用してください
+
+キー変更を使う場合は、別途「簡易キーチェンジャー」のセットアップが必要です → [キーチェンジ](keychange)
+
+| | A. Easy Key Changer 同梱版 | B. 公式版 |
+|---|---|---|
+| キー変更 | インストーラーのチェック1つで使える | 別途「簡易キーチェンジャー」等のセットアップが必要 |
+| バージョン | MPC-BE 1.9.1 ベース（表示は `1.9.1.14_ekc`） | 最新版が随時公開される |
+| 対応 | 64bitのみ | 32bit / 64bit |
+| その他 | 字幕ファイルの自動認識で使う区切り文字（`.` `\` `-` `_`）を従来どおりにしています | — |
+
+> 💡 バージョン表示の `1.9.1.14_ekc` は同梱版独自のものです。公式サイトには同じ番号のものはありません。
 
 * Everything https://www.voidtools.com/downloads/  
 （[ゆかりすたー](search_listerdb)のデータベースで検索する場合は必須ではありませんが、インストールされていると便利です）
@@ -78,9 +104,17 @@ xamppが標準の「c:\xampp」にインストールされているとして、�
 ### MPC-BE
 
 MPC-BEのセットアッププログラムを実行しインストール。  
-「コンポーネントの選択」にて「MPC Video Renderer」を選択します。
-![ゆかりインストール](images/MPC-BE_InstallerSelect.png "ゆかりインストール")
+「コンポーネントの選択」にて「**MPC Video Renderer**」を選択します。
 
+Easy Key Changer 同梱版を使う場合は、あわせて「**Easy Key Changer 1.17 (SHINTA)**」にもチェックを入れてください。
+
+![MPC-BE コンポーネントの選択](images/mpcbe_ekc_components.png "MPC-BE コンポーネントの選択")
+
+> ⚠️ 「既定のインストール」では **Easy Key Changer にチェックが入っていません。** 手動でチェックを入れてください。
+> （チェックを入れると、上の選択が自動的に「カスタム インストール」に変わります。それで問題ありません）
+> チェックを入れ忘れても、後からインストーラーを実行し直して追加できます。
+
+> 💡 チェックを入れただけでは、まだキー変更は使えません。MPC-BE 側で「外部フィルター」への登録と、「ゆかり」の設定が必要です。手順は → [キーチェンジ](keychange)
 
 #### 設定
 「再生」設定で、再生を1回に設定
@@ -207,7 +241,8 @@ Windows ファイアウォールの設定画面が出るので、両方のネッ
 [Microsoft Store](https://apps.microsoft.com/store/detail/%E3%82%86%E3%81%8B%E3%82%8A%E3%81%99%E3%81%9F%E3%83%BC-4-nebula/9NPC1S45SNHB?hl=ja-jp&gl=jp) からインストールします。作成したデータベースを使った検索の設定は → [りすたーDB検索](search_listerdb)
 
 * **キーチェンジ**（再生時にキー（音程）を変更できるようにする）  
-SHINTAさん作の「簡易キーチェンジャー」のセットアップと「ゆかり」の設定が必要です → [キーチェンジ](keychange)
+Easy Key Changer 同梱版の MPC-BE を入れた場合は、MPC-BE の外部フィルター設定と「ゆかり」の設定だけで使えます。
+公式版の MPC-BE を入れた場合は、SHINTAさん作の「簡易キーチェンジャー」を別途セットアップします → [キーチェンジ](keychange)
 
 * **コメント表示**（コメントを再生画面に流せるようにする）  
 SHINTAさん作の「ゆっこビュー」のセットアップと「ゆかり」の設定が必要です → [コメント表示機能](comment)
