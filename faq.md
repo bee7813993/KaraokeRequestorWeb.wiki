@@ -77,7 +77,9 @@ PHPのcURL拡張が読み込まれていないと発生します。接続情報�
 
 **直し方**
 
-`C:\xampp\php\brotlidec.dll` を `C:\xampp\apache\bin` にコピーして、xamppのコントロールパネルでApacheをStopしてからStartします。
+ゆかりのインストーラー（v0.10.4 以降）が自動でコピーするので、インストーラーで入れ直すだけでも直ります。
+
+手動で直す場合は、`C:\xampp\php\brotlidec.dll` を `C:\xampp\apache\bin` にコピーして、xamppのコントロールパネルでApacheをStopしてからStartします。
 
 ```powershell
 Copy-Item C:\xampp\php\brotlidec.dll C:\xampp\apache\bin\ -Force
