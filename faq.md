@@ -67,6 +67,36 @@ Serviceのところに赤い×マークが入る状態にしてください。
 
 そして、普段は極力「管理者」としてxamppを起動しないようにしてください。
 
+### 画面に「未定義の関数 curl_init() が呼び出されました」というエラーが出る
+
+PHPのcURL拡張が読み込まれていないと発生します。接続情報表示（QRコード）のほか、自動再生や動画ダウンロードなど多くの機能が動かなくなります。
+
+**新しいXAMPPでは、インストールしたままの状態で発生します。** XAMPP 8.5.12 をクリーンインストールして確認しました。php.iniは `extension=curl` が有効（行頭に `;` が付いていない）なのに読み込めない、という状態になります。
+
+原因は、PHPのcurl拡張が必要とする `brotlidec.dll` が `C:\xampp\apache\bin` に入っていないことです。ApacheからPHPを動かすとき、拡張のDLLが必要とするDLLは `C:\xampp\php` ではなく **httpd.exe のある `C:\xampp\apache\bin`** から探されます。`C:\xampp\php\brotlidec.dll` は存在しますが、そこは探されません。
+
+**直し方**
+
+`C:\xampp\php\brotlidec.dll` を `C:\xampp\apache\bin` にコピーして、xamppのコントロールパネルでApacheをStopしてからStartします。
+
+```powershell
+Copy-Item C:\xampp\php\brotlidec.dll C:\xampp\apache\bin\ -Force
+```
+
+XAMPP 8.2.12 では、同梱のPHPのcurl拡張がbrotliを使わないため、この問題は起きません。
+
+**読み込めているかの確認**
+
+ブラウザで http://localhost/dashboard/phpinfo.php を開き、ページ内を「curl」で検索します。「curl」のセクションがあれば読み込めています。
+読み込めていないときは、`C:\xampp\apache\logs\error.log` に `Unable to load dynamic library 'curl'` という行が出ます。
+
+**そのほかの原因**
+
+- `extension=curl` の行頭に `;` が付いている。外して保存し、Apacheを再起動します（php.iniの変更はApacheを再起動しないと反映されません）。phpinfoの上のほうにある「Loaded Configuration File」で、Apacheが読んでいる php.ini の場所も確認できます（通常は `C:\xampp\php\php.ini`）。
+- PHPだけを公式のzipで手動更新した。新しいPHPのcurl拡張が使うDLLが `C:\xampp\apache\bin` に足りない状態になります。[xampp-security-update](https://github.com/bee7813993/xampp-security-update) の更新スクリプトを実行すると、不足分が補われます。
+- `C:\xampp\php\ext\php_curl.dll` が無い。セキュリティソフトに削除された可能性があるので、除外設定をしたうえでXAMPPを入れ直します。
+- php.ini の `extension_dir` が、実際のXAMPPのインストール先と違う場所を指している。
+
 # 検索関連
 
 ### Everythingで検索すると検索結果が表示されるのに、ゆかりのファイル検索ではファイルが見つからない

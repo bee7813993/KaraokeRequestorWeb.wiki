@@ -23,6 +23,11 @@ MPC-BE, Everything
 から、PHPバージョンが8.0以上のもの（それ以下だとトラック検出機能等で不具合が確認されています）をダウンロード  
  （**PHP7以下は動作検証されていません**）
 
+> **PHP 8.5系（XAMPP 8.5.12 など）を入れた場合は、ひと手間必要です。**
+> インストールしたままではPHPのcURL拡張が読み込めず、接続情報表示（QRコード）や自動再生、動画ダウンロードが動きません。
+> `C:\xampp\php\brotlidec.dll` を `C:\xampp\apache\bin` にコピーして、xamppのコントロールパネルでApacheをStop→Startしてください。
+> 詳しくは [よくある質問](faq) の「未定義の関数 curl_init() が呼び出されました」の項を参照してください。
+
 
 * ゆかり https://github.com/bee7813993/KaraokeRequestorWeb/releases/latest
 
