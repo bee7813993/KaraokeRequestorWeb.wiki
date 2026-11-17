@@ -91,12 +91,24 @@ HTTPS にすると、こうなります。
 
 ## STEP 1. WireGuard トンネルを準備する
 
-WireGuard Portal で `.conf` を生成し、WireGuard for Windows にインポート＆有効化します。
-具体的な操作は wireguard-portal 側の利用ガイドを参照してください。
+WireGuard for Windows をインストールし、WireGuard Portal で作った設定ファイル（`.conf`）を取り込んで有効化します。
+ポータル側のより詳しい説明は [wireguard-portal 利用ガイド — STEP 1〜4](https://github.com/bee7813993/wireguard-portal/blob/main/docs/%E5%88%A9%E7%94%A8%E3%82%AC%E3%82%A4%E3%83%89.md#step-1--ポータルで設定ファイルを作成する) も参照してください。
+
+### 1-1. WireGuard for Windows をインストールする（初回のみ）
+
+機材PC にだけインストールします。参加者側には不要です。
+
+1. [WireGuard 公式サイトのインストールページ](https://www.wireguard.com/install/) を開き、**Windows** の「**Download Windows Installer**」をクリックする
+2. ダウンロードした `wireguard-installer.exe` を実行する（「このアプリがデバイスに変更を加えることを許可しますか？」と出たら「はい」）
+3. インストールが終わると WireGuard の画面が開く
+
+![WireGuard 公式サイトのインストールページ（Windows の「Download Windows Installer」）](images/wg_install_page.png)
+
+> インストール後の WireGuard は通知領域（タスクバー右下）に常駐し、画面を閉じても終了しません。もう一度開くときは、通知領域の WireGuard アイコンをクリックします。
+
+### 1-2. ポータルで設定ファイルを作る
 
 ![WireGuard Portal トップ画面](images/wgportal_top.png)
-
-- 参照: [wireguard-portal 利用ガイド — STEP 1〜4](https://github.com/bee7813993/wireguard-portal/blob/main/docs/%E5%88%A9%E7%94%A8%E3%82%AC%E3%82%A4%E3%83%89.md#step-1--ポータルで設定ファイルを作成する)
 
 1. 「**お名前**」を入力する（サーバー管理者が誰のポートか見分けるために使います。他の利用者には表示されません）
 2. 「**公開ポート番号 (TCP)**」に利用するポート番号を入力する（例: `11090`）
@@ -105,14 +117,24 @@ WireGuard Portal で `.conf` を生成し、WireGuard for Windows にインポ�
 5. 「**設定を生成する**」をクリック
 6. 表示された「**管理トークン**」を必ずコピーして保存する（画面を閉じると二度と表示されません）
 7. `wg-client_[ポート番号].conf` をダウンロードする
-8. WireGuard for Windows に `.conf` をインポートする
-9. トンネルを **有効化**（左のアイコンが緑のシールドになればOK）
 
 ![WireGuard Portal 設定生成フォーム（お名前・公開ポート番号・転送先ポート・公開方式）](images/wgportal_forms.png)
 
 > **転送先ポートに注意:** ここで指定するのは **機材PC 側で Apache が待ち受けているポート**です。xampp を既定のまま使うなら `80` のままで構いません。xampp の Apache を 80 以外に変更している場合は、その番号に合わせてください。番号が食い違っているとアクセスできません。
 
 > **注意:** ここで WireGuard Portal に登録した時点で、**従来の pfwd 方式は併用できなくなります**。pfwd に戻す必要がある場合は、ポータル下部の削除フォームから自分の登録を削除してください（ポート番号と管理トークンが必要です）。
+
+### 1-3. WireGuard に取り込んで有効化する
+
+1. WireGuard の画面左下の「**トンネルの追加**」をクリックし、1-2 でダウンロードした `wg-client_[ポート番号].conf` を選ぶ
+2. 左の一覧に `wg-client_[ポート番号]` が追加されるので、それを選んで「**有効化(A)**」をクリックする
+3. 次のようになれば OK です
+   - 一覧のアイコンが **緑のシールド** になり、「状態」が **有効** と表示される
+   - 「ピア」欄の「**直近のハンドシェイク**」に「○秒前」「○分○秒前」と表示される（サーバーと通信できている印です）
+
+![WireGuard for Windows でトンネルを有効化した画面（鍵・アドレス・接続先は伏せています）](images/wg_tunnel_active.png)
+
+> 有効化したトンネルは、**PC を再起動しても自動で再接続されます**。止めたいときは「**無効化(D)**」を押してください。
 
 ## STEP 2. ゆかり（xampp / Apache）を起動する
 
@@ -214,13 +236,12 @@ WireGuard Portal で `.conf` を生成し、WireGuard for Windows にインポ�
 
 ## PC を再起動したときは
 
-WireGuard のトンネルは PC 再起動で切れます。再開手順：
+WireGuard のトンネルは、**有効化したままにしておけば PC を再起動しても自動で再接続されます**（「無効化(D)」を押すまで有効のままです）。再起動したら次を確認してください。
 
-1. WireGuard for Windows を起動し、`wg-client_[ポート番号]` を選択 →「有効化(A)」
-2. xampp の Apache を Start
-3. ゆかりのオンライン接続設定ページで「接続ステータス」が **オンライン接続: OK** ／ **WireGuard: 実行中** になっていることを確認
+1. xampp の Apache を Start
+2. ゆかりのオンライン接続設定ページで「接続ステータス」が **オンライン接続: OK** ／ **WireGuard: 実行中** になっていることを確認
+   - **WireGuard: 停止中** になっている場合は、WireGuard の画面で `wg-client_[ポート番号]` を選んで「**有効化(A)**」をクリック
 
-毎回手動が面倒な場合は、WireGuard で `wg-client_[ポート番号]` を右クリック →「プロパティ」→「コンピューターの起動時にトンネルを有効化」にチェックを入れておけば自動接続できます。
 xampp も「Autostart of modules」と Startup フォルダのショートカット併用で自動起動可能です（[当日準備の xampp 項](prepare#xampp) 参照）。
 
 ---
